@@ -8,7 +8,7 @@ many additive triples: for a support point x, the two cubics q(y) and
 q(x+y) have a common support of density at least 1/64. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalCubic
+namespace AffineEvenCounts.ClassicalCubic
 open scoped BigOperators Classical
 open ClassicalPhases ClassicalTwoPoint
 local notation "𝔽" => ZMod 2
@@ -120,4 +120,4 @@ theorem circle_two_le {P : V → TopForm.Circle} (hp : HasDegreeLE 3 P) (h₂ : 
   rw [halfProbability_eq_hitFraction h₂]
   exact binary_two_le (binaryPhase_degree hp h₂)
 
-end AffineSixteen.ClassicalCubic
+end AffineEvenCounts.ClassicalCubic

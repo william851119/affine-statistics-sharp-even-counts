@@ -8,7 +8,7 @@ the complement of a codimension-two kernel. This gives four parallel rows. -/
 
 @[expose] public section
 open scoped Classical BigOperators
-namespace AffineSixteen.NegativeRankTwo
+namespace AffineEvenCounts.NegativeRankTwo
 open ClassicalPhases CubicEight CubicRows CubicFourRowCore CubicAnchor AlternatingForms BasicCubic
 local notation "𝔽" => ZMod 2
 universe u
@@ -107,4 +107,4 @@ theorem bound_of_simple (S : SimpleCore.{u}) {f : V→𝔽} (hf : HasDegreeLE 3 
     linarith [CubicFourRowCore.quadratic_core hd hz ((bitForm_zero_iff _).mp ht) hr' hzero hnon]
   · linarith [CubicFourRowCore.nonsimple_core hd hz ht hsimp hzero hnon]
 
-end AffineSixteen.NegativeRankTwo
+end AffineEvenCounts.NegativeRankTwo

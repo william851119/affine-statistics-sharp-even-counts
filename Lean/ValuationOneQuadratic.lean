@@ -9,7 +9,7 @@ import Mathlib.Tactic.Linarith
 Lemma A.5 of *Sharp affine-subspace statistics at every even count*. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 variable {V : Type*} [AddCommGroup V] [Fintype V]
 
@@ -106,4 +106,4 @@ theorem nonclassical_quadratic_upper {P : V → AddCircle (1 : ℝ)}
   have hrat : 8 * (good.card : ℚ) ≤ 3 * Fintype.card V := by exact_mod_cast hnat
   linarith
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

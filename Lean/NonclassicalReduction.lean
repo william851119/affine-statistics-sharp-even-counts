@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Multilinear.Curry
 in the nonclassical degree induction. -/
 
 @[expose] public section
-namespace AffineSixteen.Nonclassical
+namespace AffineEvenCounts.Nonclassical
 local notation "𝔽" => ZMod 2
 abbrev Circle := TopForm.Circle
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -44,4 +44,4 @@ theorem ker_eq_of_low_directions {t : ℕ} {D : V → Circle} (hD : HasDegreeLE 
   ext a
   exact (hK a).trans (mem_top_kernel_iff hD a).symm
 
-end AffineSixteen.Nonclassical
+end AffineEvenCounts.Nonclassical

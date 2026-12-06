@@ -7,7 +7,7 @@ public import DividedSquare
 transverse quartic model. -/
 
 @[expose] public section
-namespace AffineSixteen.AlternatingForms.QuarticTensor
+namespace AffineEvenCounts.AlternatingForms.QuarticTensor
 open BinaryExterior QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V] {F : Form V 4}
@@ -230,4 +230,4 @@ theorem zero_basic (M : TransverseModel F) {v : V} (hx : M.x v=0) (ht : M.t v=0)
   exact hw
 
 end TransverseModel
-end AffineSixteen.AlternatingForms.QuarticTensor
+end AffineEvenCounts.AlternatingForms.QuarticTensor

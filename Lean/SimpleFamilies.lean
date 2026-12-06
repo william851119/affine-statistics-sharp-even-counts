@@ -7,7 +7,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 /-! Radicals of linear families of simple binary alternating forms. -/
 
 @[expose] public section
-namespace AffineSixteen.AlternatingForms
+namespace AffineEvenCounts.AlternatingForms
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [FiniteDimensional 𝔽 V]
 
@@ -208,4 +208,4 @@ theorem nonsimple_on_radical {r : ℕ} (F : Form V (r+3)) {a : V} (ha : IsSimple
       have heq := codim_eq_of_le hker (ha.2.trans hdim)
       exact restrict_eq_zero_of_radical_le _ ⟨hz,hdim.symm⟩ Y hy (heq ▸ hKY)
 
-end AffineSixteen.AlternatingForms
+end AffineEvenCounts.AlternatingForms

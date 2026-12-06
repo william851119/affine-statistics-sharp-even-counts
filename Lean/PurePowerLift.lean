@@ -7,7 +7,7 @@ public import RankOneTop
 of the doubled polynomial. -/
 
 @[expose] public section
-namespace AffineSixteen.HyperplaneLift
+namespace AffineEvenCounts.HyperplaneLift
 
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -80,4 +80,4 @@ theorem split_rank_one [FiniteDimensional 𝔽 V] {r t : ℕ} {P : V → 𝕋}
   rw [← double_lift L.toAddMonoidHom (t+2) x]
   abel
 
-end AffineSixteen.HyperplaneLift
+end AffineEvenCounts.HyperplaneLift

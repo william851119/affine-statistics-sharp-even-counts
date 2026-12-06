@@ -7,7 +7,7 @@ import Mathlib.Tactic.Linarith
 /-! Counts for the symmetric difference of two binary affine flats. -/
 
 @[expose] public section
-namespace AffineSixteen.SmallSupport
+namespace AffineEvenCounts.SmallSupport
 open scoped Classical symmDiff
 
 variable {V T U : Type*} [AddCommGroup V] [Module Bit V] [Fintype V]
@@ -194,4 +194,4 @@ theorem triple_fiber_symmDiff (L : V →ₗ[Bit] T) (M : V →ₗ[Bit] U) (b : U
   rw [hc,hcardS,hcardC,hindex]
   ring
 
-end AffineSixteen.SmallSupport
+end AffineEvenCounts.SmallSupport

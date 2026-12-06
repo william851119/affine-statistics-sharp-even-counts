@@ -6,7 +6,7 @@ public import CubicQuadraticCore
 the cubic top depends on at most five coordinates. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicLinearCollapse
+namespace AffineEvenCounts.CubicLinearCollapse
 open ClassicalPhases AlternatingForms
 local notation "𝔽" => ZMod 2
 variable {W : Type*} [AddCommGroup W] [Module 𝔽 W] [Fintype W]
@@ -65,4 +65,4 @@ theorem codim_le_five {f : Point 4 × W → 𝔽} (hf : HasDegreeLE 3 f)
   rw [T.quotKerEquivRange.finrank_eq]
   simpa [Module.finrank_prod] using Submodule.finrank_le T.range
 
-end AffineSixteen.CubicLinearCollapse
+end AffineEvenCounts.CubicLinearCollapse

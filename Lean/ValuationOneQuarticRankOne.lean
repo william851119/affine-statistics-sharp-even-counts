@@ -6,7 +6,7 @@ public import ValuationOneQuarticFactor
 The cubic nonsimple estimate suffices for the classical comparison here. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.Quartic
+namespace AffineEvenCounts.ValuationOne.Quartic
 open AlternatingForms AlternatingBias ComplementaryRows ClassicalPhases HyperplaneRows HyperplaneLift
 open Residuals SmallRank RankDomination
 open scoped Classical
@@ -221,4 +221,4 @@ theorem quartic_of_classical (H : AllNonsimpleCubic.{u}) (H₄ : ClassicalNonsim
     exact hc
   · exact effective_quartic H hp hz hd hD he hn hs
 
-end AffineSixteen.ValuationOne.Quartic
+end AffineEvenCounts.ValuationOne.Quartic

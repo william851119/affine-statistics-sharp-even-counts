@@ -7,7 +7,7 @@ public import CubicSingleton
 the independent pairs of radical coordinates. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicSlopeMatching
+namespace AffineEvenCounts.CubicSlopeMatching
 open scoped BigOperators Classical
 open CubicRows CubicEight CubicFourRowCore
 local notation "𝔽" => ZMod 2
@@ -73,4 +73,4 @@ theorem correlation_by_pairs (F G H : E×Z→𝔽) :
     Fintype.expect_equiv e _ _ (fun _ => rfl)
   rw [comp,← Finset.univ_product_univ,Finset.expect_product]
 
-end AffineSixteen.CubicSlopeMatching
+end AffineEvenCounts.CubicSlopeMatching

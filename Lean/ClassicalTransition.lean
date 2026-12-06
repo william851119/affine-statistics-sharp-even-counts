@@ -7,7 +7,7 @@ import Mathlib.Tactic.Positivity
 /-! Density of exceptional derivatives of a nonexceptional binary phase. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 open scoped Classical
 open AlternatingForms
 variable {V : Type*} [AddCommGroup V] [Module Bit V] [Fintype V]
@@ -111,4 +111,4 @@ theorem few_exceptional_derivatives {m c : ℕ} {f : V → Bit}
       exact count_le_of_map i (fun _ _ he => Subtype.ext (congrArg (fun z : {a // Eligible F a} => z.val) he))
         (by omega : c+3 ≤ m+1) (few_simple_contractions F hz hs)
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

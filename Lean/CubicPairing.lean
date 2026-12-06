@@ -7,7 +7,7 @@ public import CubicRobust
 amounts to keeping the pairs with dependent projected directions. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicPairing
+namespace AffineEvenCounts.CubicPairing
 open scoped Classical BigOperators
 open ClassicalPhases BasicCubic ValuationOne
 local notation "𝔽" => ZMod 2
@@ -270,4 +270,4 @@ theorem pair_bound (hB : NonbasicBound V) (C : V → 𝔽) (hc : HasDegreeLE 3 C
   · change -35/256 ≤ (cubeBias 2 C+cubeBias 2 C')/2
     linarith [hB C hc h0 hn,hB C' hc' hz' hn']
 
-end AffineSixteen.CubicPairing
+end AffineEvenCounts.CubicPairing

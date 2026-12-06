@@ -13,7 +13,7 @@ direction certifies the complementarity hypothesis in the valuation-one case. -/
 
 @[expose] public section
 
-namespace AffineSixteen.Complementarity
+namespace AffineEvenCounts.Complementarity
 
 abbrev BinaryPoint (n : ℕ) := Fin n → ZMod 2
 
@@ -99,4 +99,4 @@ theorem normalizedDerivative_complementary {V G : Type*} [AddCommGroup V] [AddCo
     rw [show y + e + a = (y + a) + e by abel, he, he, add_comm e a, he]
     abel
 
-end AffineSixteen.Complementarity
+end AffineEvenCounts.Complementarity

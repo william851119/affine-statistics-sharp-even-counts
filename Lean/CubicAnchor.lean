@@ -7,7 +7,7 @@ public import CubicNormalRows
 constant on each fiber of a quotient. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicAnchor
+namespace AffineEvenCounts.CubicAnchor
 open scoped BigOperators Classical
 open CubicEight CommonCubic
 local notation "𝔽" => ZMod 2
@@ -121,4 +121,4 @@ theorem rank_four_cubic_core (f : U×V → 𝔽) (hf : HasDegreeLE 3 f)
   rw [hb] at hl
   convert hl using 1; norm_num
 
-end AffineSixteen.CubicAnchor
+end AffineEvenCounts.CubicAnchor

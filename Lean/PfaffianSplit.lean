@@ -5,7 +5,7 @@ public import DividedSquare
 /-! The divided square of a rank-four form extended by a transverse pair. -/
 
 @[expose] public section
-namespace AffineSixteen.AlternatingForms.BinaryExterior
+namespace AffineEvenCounts.AlternatingForms.BinaryExterior
 open QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [FiniteDimensional 𝔽 V]
@@ -35,4 +35,4 @@ theorem dividedSquare_add_pair (ω : Form V 2) (x t : Module.Dual 𝔽 V) :
     simp only [hx,ht,zero_smul,one_smul,zero_add,add_zero,wedge_add_right,wedge_add_left,
       heq,ht0,hx0] <;> abel
 
-end AffineSixteen.AlternatingForms.BinaryExterior
+end AffineEvenCounts.AlternatingForms.BinaryExterior

@@ -11,7 +11,7 @@ import Mathlib.Tactic.Ring
 of the circle is identified, additively, with `ZMod 2`. -/
 
 @[expose] public section
-namespace AffineSixteen.TopForm
+namespace AffineEvenCounts.TopForm
 
 abbrev Circle := AddCircle (1 : ℝ)
 
@@ -324,4 +324,4 @@ theorem complementary_curryLeft_zero [Module (ZMod 2) V] {m : ℕ} {P : V → Ci
   rw [multilinear_cons, hz]
   rfl
 
-end AffineSixteen.TopForm
+end AffineEvenCounts.TopForm

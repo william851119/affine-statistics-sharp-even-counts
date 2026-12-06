@@ -8,7 +8,7 @@ import Mathlib.Tactic.FinCases
 coordinate computations in the negative-rank-four cubic argument. -/
 
 @[expose] public section
-namespace AffineSixteen.QuadraticFour
+namespace AffineEvenCounts.QuadraticFour
 open ClassicalPhases BasicCubic
 local notation "𝔽" => ZMod 2
 abbrev Space := Point 4
@@ -96,4 +96,4 @@ theorem exists_code {q : Space → 𝔽} (hq : HasDegreeLE 2 q) (hz : q 0=0) :
 
 def standard (v : Space) : 𝔽 := v 0+v 1+v 0*v 1+v 2*v 3
 
-end AffineSixteen.QuadraticFour
+end AffineEvenCounts.QuadraticFour

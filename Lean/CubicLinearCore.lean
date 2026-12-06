@@ -5,7 +5,7 @@ public import CubicQuadraticCore
 /-! The rank-one pairs and the proper-kernel branch of the linear core. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicLinearCore
+namespace AffineEvenCounts.CubicLinearCore
 open CubicEight CubicAnchor ClassicalPhases CommonCubic CubicQuadraticCore
 open scoped BigOperators Classical
 local notation "𝔽" => ZMod 2
@@ -81,4 +81,4 @@ theorem proper (f : U×V → 𝔽) (hf : HasDegreeLE 3 f) (hz : f 0=0) (h0 : Has
   rw [correlation_rows]; change -35/256 ≤ 𝔼 i, 𝔼 j, correlation (F i) (F j) (F (i+j))
   linarith [kerCount L hLn]
 
-end AffineSixteen.CubicLinearCore
+end AffineEvenCounts.CubicLinearCore

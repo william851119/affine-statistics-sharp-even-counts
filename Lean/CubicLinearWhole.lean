@@ -7,7 +7,7 @@ public import CubicLinearCore
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.CubicLinearWhole
+namespace AffineEvenCounts.CubicLinearWhole
 open CubicEight CubicAnchor
 local notation "𝔽" => ZMod 2
 variable {U V : Type*} [AddCommGroup U] [Module 𝔽 U] [Fintype U]
@@ -134,4 +134,4 @@ theorem nontrivial_coefficient_of_count (hc : ColoringBound) (f : Four×V→𝔽
     (fun h=>hn (0,x+a) ((coefficient_bias hrow (x+a)).symm.trans ((congrArg bias hsum).trans h)))
   exact (by norm_num : (-35:ℚ)/256≤ -30/256).trans (linear_rows_count f hf0 hrow ha hh)
 
-end AffineSixteen.CubicLinearWhole
+end AffineEvenCounts.CubicLinearWhole

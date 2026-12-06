@@ -13,7 +13,7 @@ An order-`r` form is simple when it is nonzero and its radical has codimension `
 
 @[expose] public section
 
-namespace AffineSixteen.AlternatingForms
+namespace AffineEvenCounts.AlternatingForms
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -329,4 +329,4 @@ theorem eq_of_simple_radical_eq [FiniteDimensional 𝔽 V] {r : ℕ}
         ((G.compLinearMap s).eq_smul_basis_det e).symm
   exact AlternatingMap.ext (fun x => (hf x).trans (hsame ▸ (hg x).symm))
 
-end AffineSixteen.AlternatingForms
+end AffineEvenCounts.AlternatingForms

@@ -2,16 +2,16 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "AffineSixteen.sharp_affine_statistics"
+    "AffineEvenCounts.sharp_affine_statistics"
   ],
   "definition_names": [
-    "AffineSixteen.Point",
-    "AffineSixteen.IsAffineFlat",
-    "AffineSixteen.affineFlats",
-    "AffineSixteen.intersectionProbability",
-    "AffineSixteen.beta",
-    "AffineSixteen.SignedValuation.hasValuation",
-    "AffineSixteen.SignedValuation.probability"
+    "AffineEvenCounts.Point",
+    "AffineEvenCounts.IsAffineFlat",
+    "AffineEvenCounts.affineFlats",
+    "AffineEvenCounts.intersectionProbability",
+    "AffineEvenCounts.beta",
+    "AffineEvenCounts.SignedValuation.hasValuation",
+    "AffineEvenCounts.SignedValuation.probability"
   ],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
 }

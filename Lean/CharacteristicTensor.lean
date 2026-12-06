@@ -10,7 +10,7 @@ import Mathlib.LinearAlgebra.Dimension.Constructions
 the all-even manuscript. -/
 
 @[expose] public section
-namespace AffineSixteen.CharacteristicTensor
+namespace AffineEvenCounts.CharacteristicTensor
 
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -215,4 +215,4 @@ theorem two_powers [FiniteDimensional 𝔽 V] {F : RankOneTop.Form V (m+3)} (hn 
   refine ⟨L,M,congrArg Prod.fst he,congrArg Prod.snd he,hs,fun x => ?_⟩
   simpa only [(bits A).resolve_left hA, (bits B).resolve_left hB, mul_one] using formula x
 
-end AffineSixteen.CharacteristicTensor
+end AffineEvenCounts.CharacteristicTensor

@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 /-! Changing the base value of a binary polynomial and the rooted two-point estimate. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 open scoped Classical
 variable {V : Type*} [AddCommGroup V] [Module Bit V] [Fintype V]
 
@@ -57,4 +57,4 @@ theorem robust_hitFraction_two {r : ℕ} {f : V → Bit} (hr : 4 ≤ r) (hf : Ha
     _ ≤ _ := hg
     _ = _ := by change beta r 2 * _ = _; ring
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

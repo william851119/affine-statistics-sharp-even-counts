@@ -7,7 +7,7 @@ public import ValuationOneRankDomination
 one minus the mass of the first-slot radical of the doubled top form. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -104,4 +104,4 @@ theorem positive_contraction_rank [FiniteDimensional 𝔽 V] {m : ℕ} {P : V �
     simpa [MultilinearMap.curryLeft_apply] using hh
   exact hn ((TopForm.multilinear_eq_zero_iff _).mp hzero)
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

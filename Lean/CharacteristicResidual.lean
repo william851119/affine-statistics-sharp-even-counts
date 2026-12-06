@@ -6,7 +6,7 @@ public import CharacteristicTensor
 preserves the distinguished complementary direction. -/
 
 @[expose] public section
-namespace AffineSixteen.CharacteristicTensor
+namespace AffineEvenCounts.CharacteristicTensor
 open HyperplaneLift
 
 local notation "𝔽" => ZMod 2
@@ -84,4 +84,4 @@ theorem rank_two_residual {m : ℕ} {P : V → 𝕋} (h0 : P 0=0) (e : V)
   · change P x = (P x-X x-Y x)+X x+Y x
     abel
 
-end AffineSixteen.CharacteristicTensor
+end AffineEvenCounts.CharacteristicTensor

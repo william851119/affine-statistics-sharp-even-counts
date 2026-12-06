@@ -6,7 +6,7 @@ public import ClassicalInduction
 /-! Sharp higher-valuation cube bound for classical (two-torsion) phases. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 
 variable {V : Type*} [AddCommGroup V] [Module Bit V] [Fintype V]
 
@@ -32,4 +32,4 @@ theorem classical_halfProbability_robust {r c : ℕ} {P : V → TopForm.Circle}
   rw [halfProbability_eq_hitFraction h₂]
   exact robust_hitFraction hc hcr (binaryPhase_degree hp h₂) hn
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

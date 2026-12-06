@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 a pure tensor power of the quotient functional. -/
 
 @[expose] public section
-namespace AffineSixteen.RankOneTop
+namespace AffineEvenCounts.RankOneTop
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] {m : ℕ}
@@ -75,4 +75,4 @@ theorem pure_power {F : Form V (m+1)} (hn : F≠0)
   intro v
   simpa only [ho, mul_one] using formula v
 
-end AffineSixteen.RankOneTop
+end AffineEvenCounts.RankOneTop

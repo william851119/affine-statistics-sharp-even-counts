@@ -10,7 +10,7 @@ vectors is mathlib's `card_linearIndependent`. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 theorem card_independent_eq_beta_mul {V : Type*} [AddCommGroup V] [Module (ZMod 2) V]
     [Finite V] {m : ℕ} (hm : m ≤ Module.finrank (ZMod 2) V) :
@@ -35,4 +35,4 @@ theorem card_independent_eq_beta_mul {V : Type*} [AddCommGroup V] [Module (ZMod 
   field_simp
   rfl
 
-end AffineSixteen
+end AffineEvenCounts

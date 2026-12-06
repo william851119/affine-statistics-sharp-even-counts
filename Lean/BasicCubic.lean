@@ -7,7 +7,7 @@ import Mathlib.Tactic.Linarith
 /-! Quadratic polar averages and the basic-cubic estimate in Appendix B.6. -/
 
 @[expose] public section
-namespace AffineSixteen.BasicCubic
+namespace AffineEvenCounts.BasicCubic
 open ClassicalPhases AlternatingForms ValuationOne
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -192,4 +192,4 @@ theorem gauss_dichotomy {q : V → 𝔽} (hq : HasDegreeLE 2 q) (hz : q 0=0) :
     rw [show Walsh.sign (q a)= -1 by simp [Walsh.sign,hqA]] at he
     unfold signMean; linarith
 
-end AffineSixteen.BasicCubic
+end AffineEvenCounts.BasicCubic

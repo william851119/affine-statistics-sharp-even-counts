@@ -6,7 +6,7 @@ public import CubicNormalRows
 a three-coordinate quotient, up to an affine-linear summand. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalCubic
+namespace AffineEvenCounts.ClassicalCubic
 open scoped BigOperators Classical
 open CubicEight CubicRows ClassicalPhases ClassicalTwoPoint
 local notation "𝔽" => ZMod 2
@@ -133,4 +133,4 @@ theorem equality_iff {f : V → 𝔽} (hf : HasDegreeLE 3 f) :
     rw [exceptional_hitFraction hh (by decide)]
     norm_num [beta,Finset.prod_range_succ]
 
-end AffineSixteen.ClassicalCubic
+end AffineEvenCounts.ClassicalCubic

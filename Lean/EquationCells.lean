@@ -8,7 +8,7 @@ here runs over all tuples, including dependent and inconsistent systems. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 open Complementarity
 
@@ -19,4 +19,4 @@ noncomputable def equationCountProbability {n : ℕ} (c s : ℕ) (A : Finset (Po
   ((Finset.univ.filter (fun y : Fin c → Equation n => (A ∩ equationCell y).card = s)).card : ℚ) /
     (Fintype.card (Fin c → Equation n) : ℚ)
 
-end AffineSixteen
+end AffineEvenCounts

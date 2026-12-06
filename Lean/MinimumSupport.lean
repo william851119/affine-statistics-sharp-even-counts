@@ -9,14 +9,14 @@ import Mathlib.Tactic.Abel
 /-!
 # The minimum support bound
 
-This proves the support estimate in Lemma 2.2 of Ting-Wei Chao's
-*Affine intersections divisible by sixteen*. The counting argument works over every
-finite abelian group and for every abelian group of values.
+A nonzero function of additive degree at most `r` is nonzero on at least a
+`2^(-r)` fraction of its domain. The counting proof of Lemma D.3 works for
+every finite abelian domain and every abelian group of values.
 -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 variable {V T : Type*} [AddCommGroup V] [AddCommGroup T]
 
@@ -148,4 +148,4 @@ theorem firstDifference_misses {r : ℕ} {P : V → T} (hdeg : HasDegreeLE r P)
     simp only [ne_eq, sub_eq_iff_eq_add, add_comm target, zero_add]
   simpa only [hs] using minimumSupport hdegQ ⟨0, hne⟩
 
-end AffineSixteen
+end AffineEvenCounts

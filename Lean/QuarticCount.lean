@@ -7,7 +7,7 @@ public import PfaffianSplit
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.AlternatingForms.QuarticTensor.TransverseModel
+namespace AffineEvenCounts.AlternatingForms.QuarticTensor.TransverseModel
 open BinaryExterior QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V] {F : Form V 4}
@@ -217,4 +217,4 @@ theorem quartic_dichotomy (F : Form V 4) (hn : F≠0)
     · exact Or.inr (M.transverse_count hs he)
   · exact Or.inr ((by norm_num : (95:ℚ)/128 ≤ 7/8).trans (no_transverse_count F hn hnf hs ht))
 
-end AffineSixteen.AlternatingForms.QuarticTensor.TransverseModel
+end AffineEvenCounts.AlternatingForms.QuarticTensor.TransverseModel

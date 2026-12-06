@@ -15,13 +15,13 @@ public import SignedValuation
 /-!
 # Finite affine intersection statistics
 
-Exact finite maxima for every positive even intersection count, the
-signed-weight valuation bound and the divisible-by-sixteen upper bound.
+The finite rank-product ratio bounds the valuation event for integer weights
+and gives the attained maximum for each positive even intersection count.
 -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 open Complementarity
 
@@ -166,4 +166,4 @@ theorem affine_intersection_upper_bound
   rw [beta_ratio_swap hkd hdn]
   exact hmax.2 ⟨A, rfl⟩
 
-end AffineSixteen
+end AffineEvenCounts

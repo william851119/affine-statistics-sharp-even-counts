@@ -10,7 +10,7 @@ import Mathlib.Tactic.Ring
 in Sections 4–5 of *Sharp affine-subspace statistics at every even count*. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 def dyadic (r : ℕ) : ℚ := (1 / 2 : ℚ) ^ r
 
@@ -129,4 +129,4 @@ theorem bias_after_deletion (m : ℕ) :
   unfold surplus at h
   linarith
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

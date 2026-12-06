@@ -6,7 +6,7 @@ public import CubicEight
 slice transfers the eight-point estimate to arbitrary ambient dimension. -/
 
 @[expose] public section
-namespace AffineSixteen.CommonCubic
+namespace AffineEvenCounts.CommonCubic
 open scoped BigOperators Classical
 open CubicEight
 local notation "𝔽" => ZMod 2
@@ -100,4 +100,4 @@ theorem dichotomy {f g h : V → 𝔽} (hf : HasDegreeLE 3 f)
     · exact Or.inl ((correlation_pair f g h) ▸ quadratic_bias hR hc)
   · exact Or.inl ((nonzero_top hf hq hg hh).trans (by norm_num))
 
-end AffineSixteen.CommonCubic
+end AffineEvenCounts.CommonCubic

@@ -6,7 +6,7 @@ import Mathlib.Tactic.LinearCombination
 /-! A constant negative mixed row forces the exceptional cubic. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicRows
+namespace AffineEvenCounts.CubicRows
 open scoped BigOperators Classical
 open ClassicalPhases ClassicalTwoPoint
 local notation "𝔽" => ZMod 2
@@ -102,4 +102,4 @@ theorem exceptional_constant_negative (f : B×W → 𝔽) (hf : HasDegreeLE 3 f)
   · have hc' : (2:ℚ)*(2^3*(supportPoints q).card) = 3*(Fintype.card (B×W):ℚ) := by exact_mod_cast he.1
     exfalso; linarith
 
-end AffineSixteen.CubicRows
+end AffineEvenCounts.CubicRows

@@ -1,6 +1,6 @@
 # Sharp affine-subspace statistics at every even count
 
-Ting-Wei Chao is responsible for this work. ChatGPT 6 Pro developed the mathematical arguments. Codex wrote the Lean statements and proofs.
+Ting-Wei Chao
 
 ## Result
 
@@ -19,13 +19,15 @@ The same fraction bounds the probability that the sum of **any integer weight** 
 
 Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](companion.pdf)
 
-The Lean declaration `AffineSixteen.sharp_affine_statistics` proves both parts of Theorem 1.1 together for every $n\ge d\ge k\ge1$. Counts divisible by sixteen are precisely the cases $k\ge4$ in the same theorem. The paper goes further in Theorem 1.2 by classifying all maximizing sets when $n\ge d+2$. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
+The Lean declaration `AffineEvenCounts.sharp_affine_statistics` proves both parts of Theorem 1.1 together for every $n\ge d\ge k\ge1$. The paper goes further in Theorem 1.2 by classifying all maximizing sets when $n\ge d+2$. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
 
 ## Earlier results
 
-Zixuan Xu introduced the affine-flat statistic and determined the order of the deficit for even counts in the large-$d$ regime. Xu's Lemma 3.1 already gives the exact finite answer for the half-size count $s=2^{d-1}$ when $d>1$, and Theorem 1.4 gives its limit $1-2^{-d}$. [Xu, Theorems 1.1 and 1.4 and Lemma 3.1, April 2026](https://arxiv.org/html/2604.13402v1#S1)
+Noga Alon, Maria Axenovich and John Goldwasser studied the same counting question for coordinate subcubes, obtained by fixing $n-d$ coordinates. For even $s=j2^k\le 2^{d-1}$ with $j$ odd, they gave $\prod_{i=k+1}^{d}(1-2^{-i})$ as a lower bound for the limiting maximum. In the affine problem the sample includes $d$-flats in every direction. [Alon–Axenovich–Goldwasser, Theorem 2, October 2024](https://arxiv.org/html/2410.20498v1#S1)
 
-Ting-Wei Chao, Zixuan Xu and Dmitrii Zakharov counted the flats transverse to the parallel-flat construction. For sufficiently large $k$ they obtained the limiting estimate $\lambda^*(d,j2^k)=1-(1-2^{-(d-k)})2^{-k}+O(2^{-3k/2})$. The all-even theorem gives a matching finite upper bound for that construction at every $n\ge d$ and every $k\ge1$. It determines the exact individual-count statistic throughout the even range. [Chao–Xu–Zakharov, Proposition 1.1, Theorem 1.2 and §2.1, July 2026](https://arxiv.org/html/2607.25920v1#S1)
+Zixuan Xu introduced the affine-flat statistic and computed the finite probability achieved by a union of $j$ parallel flats. Xu proved optimality at the half-size count $s=2^{d-1}$ for $d>1$, where the limiting maximum is $1-2^{-d}$, and conjectured that the construction is asymptotically optimal for each fixed $k\ge1$ as $d$ grows. [Xu, construction](https://arxiv.org/html/2604.13402v1#S2.SS1) · [Lemma 3.1](https://arxiv.org/html/2604.13402v1#S3.SS1) · [Conjecture 5.1](https://arxiv.org/html/2604.13402v1#S5.SS1)
+
+Ting-Wei Chao, Zixuan Xu and Dmitrii Zakharov obtained the limiting estimate $\lambda^*(d,j2^k)=1-(1-2^{-(d-k)})2^{-k}+O(2^{-3k/2})$ for sufficiently large $k$. Theorem 1.1 of the companion paper proves that Xu’s construction attains the exact maximum for every positive even count and every finite $n\ge d$. [Chao–Xu–Zakharov, Proposition 1.1 and Theorem 1.2, July 2026](https://arxiv.org/html/2607.25920v1#S1)
 
 ## Formalization
 
@@ -39,6 +41,10 @@ lake build Challenge Solution
 ```
 
 Palomar calls the file containing the statement to be audited the **Challenge**, and the file supplying its proof the **Solution**. Comparator checks that the proof establishes the stated theorem using its seven definitions. The Solution uses the standard axioms `propext`, `Classical.choice` and `Quot.sound`. The manual **Palomar preflight** workflow runs the pinned registry pipeline on a pushed commit. [Comparator configuration](comparator.json) · [Palomar submission guide](https://palomar-registry.org/how-to-submit)
+
+## Declaration of AI use
+
+ChatGPT 6 Pro developed the mathematical arguments in this paper. Codex wrote the Lean statements and proofs. The author takes responsibility for this work.
 
 ## License
 

@@ -8,7 +8,7 @@ on at least half of the nonzero-row pivots the cubic on the hyperplane
 has genuinely linear double. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.Quartic
+namespace AffineEvenCounts.ValuationOne.Quartic
 open AlternatingForms ComplementaryRows AlternatingBias
 open scoped Classical
 local notation "𝔽" => ZMod 2
@@ -134,4 +134,4 @@ theorem quartic_factor_rank_ge_two (H : ∀ Y : Submodule 𝔽 V, ClassicalNonsi
   norm_num only [dyadic,one_div_pow,show (2:ℚ)^3=8 by norm_num]
   linarith
 
-end AffineSixteen.ValuationOne.Quartic
+end AffineEvenCounts.ValuationOne.Quartic

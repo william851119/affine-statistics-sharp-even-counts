@@ -8,7 +8,7 @@ public import SingletonTables
 /-! The simple-core case of the sharp nonbasic cubic estimate. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicSimpleCore
+namespace AffineEvenCounts.CubicSimpleCore
 open scoped BigOperators Classical
 open CubicRows CubicEight CubicFourRowCore CubicSingleton CubicSimpleSlices
   CubicSlopeMatching ClassicalPhases AlternatingForms SingletonTables
@@ -121,4 +121,4 @@ theorem simple_core {f : B×Z → 𝔽} (hf : HasDegreeLE 3 f) (h0 : f 0=0)
   rw [four_row_formula (fun i x => f (i,x)) hz hn]
   linarith
 
-end AffineSixteen.CubicSimpleCore
+end AffineEvenCounts.CubicSimpleCore

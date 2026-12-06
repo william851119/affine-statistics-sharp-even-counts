@@ -10,7 +10,7 @@ import Mathlib.Tactic.Module
 polynomial has a distinguished point given by the sum of its support points. -/
 
 @[expose] public section
-namespace AffineSixteen.SmallSupport
+namespace AffineEvenCounts.SmallSupport
 
 abbrev Bit := ZMod 2
 
@@ -246,4 +246,4 @@ theorem degree_fiber_indicator [Module Bit V] {r : ℕ} (L : V →ₗ[Bit] Point
   simpa only [he, Finset.card_univ, Fintype.card_fin] using
     degree_prod_bits (Finset.univ : Finset (Fin r)) l (fun i => 1 - b i)
 
-end AffineSixteen.SmallSupport
+end AffineEvenCounts.SmallSupport

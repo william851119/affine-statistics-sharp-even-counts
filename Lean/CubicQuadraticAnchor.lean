@@ -9,7 +9,7 @@ import Mathlib.Tactic.NormNum.IsSquare
 the absence of a negative rank-two derivative. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicAnchor
+namespace AffineEvenCounts.CubicAnchor
 open scoped BigOperators Classical
 open CubicEight ClassicalPhases BasicCubic AlternatingForms
 local notation "𝔽" => ZMod 2
@@ -116,4 +116,4 @@ theorem rank_four_anchor {f : V → 𝔽} (hf : HasDegreeLE 3 f) (h0 : f 0=0)
   simp only [test,diff]
   abel
 
-end AffineSixteen.CubicAnchor
+end AffineEvenCounts.CubicAnchor

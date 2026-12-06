@@ -7,7 +7,7 @@ public import Mathlib.LinearAlgebra.Determinant
 /-! Dimension and radical descent for alternating forms on binary vector spaces. -/
 
 @[expose] public section
-namespace AffineSixteen.AlternatingForms.BinaryExterior
+namespace AffineEvenCounts.AlternatingForms.BinaryExterior
 local notation "𝔽" => ZMod 2
 variable {V W : Type*} [AddCommGroup V] [Module 𝔽 V] [AddCommGroup W] [Module 𝔽 W]
 
@@ -94,5 +94,5 @@ theorem no_one_extra_dimension {n : ℕ} [FiniteDimensional 𝔽 V] {F : Form V 
   have hne : (⊤ : Submodule 𝔽 (Point (n+2))) ≠ ⊥ := top_ne_bot
   exact hne (htop.symm.trans hG)
 
-end AffineSixteen.AlternatingForms.BinaryExterior
+end AffineEvenCounts.AlternatingForms.BinaryExterior
 

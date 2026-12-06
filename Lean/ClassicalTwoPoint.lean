@@ -12,7 +12,7 @@ import Mathlib.Tactic.Ring
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ClassicalTwoPoint
+namespace AffineEvenCounts.ClassicalTwoPoint
 open TwoPoint ClassicalPhases
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
@@ -295,4 +295,4 @@ theorem circle_robust_two_point {r : ℕ} (hr : 4 ≤ r) {P : V → TopForm.Circ
   exact robust_two_point hr (by simp [h0]) (circle_bit_degree hp ht)
     (fun he => hne (circle_exceptional_of_binary h0 ht he))
 
-end AffineSixteen.ClassicalTwoPoint
+end AffineEvenCounts.ClassicalTwoPoint

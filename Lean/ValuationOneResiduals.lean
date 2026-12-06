@@ -8,7 +8,7 @@ import Mathlib.Tactic.Linarith
 Sections 5.1 and 5.2 of *Sharp affine-subspace statistics at every even count*. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.Residuals
+namespace AffineEvenCounts.ValuationOne.Residuals
 
 variable {Ω : Type*} [Fintype Ω]
 
@@ -129,4 +129,4 @@ theorem rankDomination_twoRows (J G Z₁ Z₂ : Ω → Bool) (p q : ℚ) (hp : 1
   convert h using 2
   ring
 
-end AffineSixteen.ValuationOne.Residuals
+end AffineEvenCounts.ValuationOne.Residuals

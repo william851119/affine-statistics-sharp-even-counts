@@ -6,7 +6,7 @@ public import CubicDescent
 signed two-direction correlation at least -5/64. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalCubic
+namespace AffineEvenCounts.ClassicalCubic
 open scoped BigOperators Classical
 open CubicEight ClassicalPhases CubicDescent AlternatingForms
 local notation "𝔽" => ZMod 2
@@ -115,4 +115,4 @@ theorem simple_nonexceptional_lower {f : V → 𝔽} (hf : HasDegreeLE 3 f) (h0 
   · have hn : ¬HasDegreeLE 2 f := fun h => hs.1 ((bitForm_zero_iff hf).mpr h)
     exact (by norm_num : (-5/64:ℚ)≤0).trans (exceptional_pullback hg hg0 π hπ l h hn he)
 
-end AffineSixteen.ClassicalCubic
+end AffineEvenCounts.ClassicalCubic

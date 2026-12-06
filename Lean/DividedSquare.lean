@@ -6,7 +6,7 @@ public import BinaryExterior
 
 @[expose] public section
 open scoped BigOperators
-namespace AffineSixteen.AlternatingForms.BinaryExterior
+namespace AffineEvenCounts.AlternatingForms.BinaryExterior
 open QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -184,4 +184,4 @@ theorem cubic_zero_of_bilinear_factors (B : Form V 2) (hB : 4≤codim (radical B
   have := codim_antitone hk
   omega
 
-end AffineSixteen.AlternatingForms.BinaryExterior
+end AffineEvenCounts.AlternatingForms.BinaryExterior

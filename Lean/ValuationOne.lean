@@ -10,7 +10,7 @@ import Mathlib.Tactic.Ring
 The remaining analytical inputs are stated in `NearTopInputs`. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 variable {V : Type*} [AddCommGroup V]
 
@@ -182,4 +182,4 @@ theorem nearTop_all_degrees_of_inputs (hbin : ∀ a : V, a+a=0) (I : NearTopInpu
     rw [heq] at hP ⊢
     exact nearTop_upper_of_inputs hbin I m P hP
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

@@ -9,7 +9,7 @@ in Propositions A.8 and B.19. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ClassicalQuartic
+namespace AffineEvenCounts.ClassicalQuartic
 open AlternatingForms QuarticIncidence TwoPoint
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
@@ -112,4 +112,4 @@ theorem anchor_with_OR (F : Form V 4) {a : V} (ha : IsSimple (F.curryLeft a))
   change 0≤𝔼 b, (if b∈K then g b+35/256 else 0) at hpair
   linarith
 
-end AffineSixteen.ClassicalQuartic
+end AffineEvenCounts.ClassicalQuartic

@@ -12,7 +12,7 @@ import Mathlib.Tactic.Ring
 
 @[expose] public section
 open scoped BigOperators
-namespace AffineSixteen.Walsh
+namespace AffineEvenCounts.Walsh
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -138,4 +138,4 @@ theorem exists_sq_gt_sixteenth (hcard : Fintype.card V = 8) (g : V → ℚ)
   simp only [pow_two,hp,Finset.sum_const,Finset.card_univ,dual_card,hcard,nsmul_eq_mul] at h
   norm_num at h
 
-end AffineSixteen.Walsh
+end AffineEvenCounts.Walsh

@@ -11,7 +11,7 @@ normal rows gives the uniform distribution on distinct affine flats. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 open Complementarity
 
@@ -252,4 +252,4 @@ theorem intersection_upper_of_equation_count {n d k s : ℕ} (hdn : d ≤ n) (A 
   rw [mul_comm]
   exact (scaled_intersectionProbability_le_equationCountProbability hdn s A).trans hcount
 
-end AffineSixteen
+end AffineEvenCounts

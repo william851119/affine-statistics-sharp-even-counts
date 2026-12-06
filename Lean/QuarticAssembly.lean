@@ -11,7 +11,7 @@ estimate to the signed estimate for nonbasic binary cubics. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ClassicalQuartic
+namespace AffineEvenCounts.ClassicalQuartic
 open AlternatingForms ClassicalPhases CubicPairing BasicCubic TwoPoint
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
@@ -69,4 +69,4 @@ theorem nonsimple_bias_of_nonbasic
   intro m
   exact ValuationOne.AlternatingBias.all_degrees_of_quartic hq m W
 
-end AffineSixteen.ClassicalQuartic
+end AffineEvenCounts.ClassicalQuartic

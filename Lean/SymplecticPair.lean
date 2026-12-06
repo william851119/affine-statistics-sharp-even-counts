@@ -6,7 +6,7 @@ public import BasicCubicFactor
 /-! Orthogonal complements of a symplectic pair and their uniform measures. -/
 
 @[expose] public section
-namespace AffineSixteen.SymplecticPair
+namespace AffineEvenCounts.SymplecticPair
 open AlternatingForms AlternatingForms.BinaryExterior ValuationOne
 open scoped BigOperators Classical
 local notation "𝔽" => ZMod 2
@@ -146,4 +146,4 @@ theorem orthogonal_pairs (B : Form V 2) (hr : codim (radical B)=6) {a : V} (ha :
   change dyadic (codim K)*(𝔼 u : K, dyadic (codim K)*(𝔼 v : K, TwoPoint.bit (pair (restrict B K) u v=1)))=_
   rw [← Finset.mul_expect,pair_density,hdim,hmass]; norm_num [dyadic]
 
-end AffineSixteen.SymplecticPair
+end AffineEvenCounts.SymplecticPair

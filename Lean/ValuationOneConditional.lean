@@ -12,7 +12,7 @@ import Mathlib.Tactic.Linarith
 manuscript, with conditionally sampled directions parametrized by a coset. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -288,4 +288,4 @@ theorem conditional_quadratic_joint [Fintype V] [FiniteDimensional 𝔽 V] (m : 
   exact mul_le_mul_of_nonneg_left (conditional_quadratic_lower m ℓ e hℓ P hp hd hz he hn)
     (dyadic_pos _).le
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

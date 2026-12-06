@@ -6,7 +6,7 @@ public import BinaryExterior
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.AlternatingForms.QuarticTensor
+namespace AffineEvenCounts.AlternatingForms.QuarticTensor
 open BinaryExterior QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
@@ -188,4 +188,4 @@ theorem transverse_model {F : Form V 4} (ht : Transverse F) : Nonempty (Transver
   · change F=C+(F-C)
     abel
 
-end AffineSixteen.AlternatingForms.QuarticTensor
+end AffineEvenCounts.AlternatingForms.QuarticTensor

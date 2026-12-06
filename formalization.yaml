@@ -8,8 +8,7 @@ project:
     Writing s as j times 2^k with j odd, a union of j parallel flats of
     codimension d-k attains the maximum. The same finite rank-product ratio
     bounds the probability that an arbitrary integer weight on the flat sums
-    to an odd multiple of 2^k. Values of k at least four give the case of
-    counts divisible by sixteen.
+    to an odd multiple of 2^k.
   authors: ["Ting-Wei Chao"]
   responsible_maintainers: ["Ting-Wei Chao"]
   license: CC-BY-NC-SA-4.0
@@ -20,14 +19,21 @@ classification:
   msc2020: ["05D05", "05B25"]
 sources:
   - title: Sharp affine-subspace statistics at every even count
+    authors: ["Ting-Wei Chao"]
     type: manuscript
     location: "companion.pdf, Theorem 1.1, equations (1) and (2)"
     relationship: formalizes
+  - title: On hypercube statistics
+    authors: ["Noga Alon", "Maria Axenovich", "John Goldwasser"]
+    id: "https://arxiv.org/abs/2410.20498v1"
+    type: article
+    location: "Theorem 2"
+    relationship: background
   - title: Affine Subspace Statistics in the Hypercube
     authors: ["Zixuan Xu"]
     id: "https://arxiv.org/abs/2604.13402v1"
     type: article
-    location: "Theorems 1.1 and 1.4, Lemma 3.1"
+    location: "Section 2.1, Lemma 3.1, Theorem 1.4, Conjecture 5.1"
     relationship: background
   - title: "Asymptotically sharp bounds for affine subspace statistics in 𝔽₂ⁿ"
     authors: ["Ting-Wei Chao", "Zixuan Xu", "Dmitrii Zakharov"]
@@ -58,9 +64,9 @@ review:
     mathematical review has not been reported. Palomar performs its own
     mechanical verification and editorial review on the submitted commit.
 alignment:
-  namespace: AffineSixteen
+  namespace: AffineEvenCounts
   statements:
     - source: "Companion paper, Theorem 1.1, equations (1) and (2)"
-      lean: AffineSixteen.sharp_affine_statistics
+      lean: AffineEvenCounts.sharp_affine_statistics
       module: Solution
       status: proved

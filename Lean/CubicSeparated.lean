@@ -9,7 +9,7 @@ the three-dimensional summand and its complement. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.CubicSeparated
+namespace AffineEvenCounts.CubicSeparated
 open CubicEight CubicRows ClassicalPhases
 local notation "𝔽" => ZMod 2
 variable {Z : Type*} [AddCommGroup Z] [Module 𝔽 Z] [Fintype Z]
@@ -76,4 +76,4 @@ theorem bound (F : B→E×Z→𝔽) (s : B→E→𝔽) (c : B→Z→𝔽)
     simpa [hsign] using hmix
   linarith [(abs_le.mp hab).1]
 
-end AffineSixteen.CubicSeparated
+end AffineEvenCounts.CubicSeparated

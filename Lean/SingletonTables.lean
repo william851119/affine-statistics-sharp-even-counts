@@ -7,7 +7,7 @@ public import CubicSingleton
 /-! Exact correlations of character twists of singleton truth tables on eight points. -/
 
 @[expose] public section
-namespace AffineSixteen.SingletonTables
+namespace AffineEvenCounts.SingletonTables
 open CubicEight CubicSingleton Walsh
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -143,4 +143,4 @@ theorem spike_self {s : E} (hs : s≠0) : correlation (spike s) (spike s) (spike
   rw [←he,centered,TopForm.binary_add_self,zero_add,centered_formula]
   norm_num [TwoPoint.bit,hs,sign,TopForm.binary_add_self]
 
-end AffineSixteen.SingletonTables
+end AffineEvenCounts.SingletonTables

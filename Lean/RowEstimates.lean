@@ -8,7 +8,7 @@ import ValuationOneResiduals
 used in the inner induction on the degree of the doubled phase. -/
 
 @[expose] public section
-namespace AffineSixteen.HyperplaneRows
+namespace AffineEvenCounts.HyperplaneRows
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
@@ -86,4 +86,4 @@ theorem clip_toggle [FiniteDimensional 𝔽 V] {c : ℕ} (hc : 2≤c)
     rw [h]
     exact bounds.2
 
-end AffineSixteen.HyperplaneRows
+end AffineEvenCounts.HyperplaneRows

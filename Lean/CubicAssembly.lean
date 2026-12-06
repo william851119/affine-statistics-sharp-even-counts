@@ -9,7 +9,7 @@ public import CubicSimpleCore
 estimate for a nonbasic cubic. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalCubic
+namespace AffineEvenCounts.ClassicalCubic
 open ClassicalPhases BasicCubic CubicEight CubicAnchor AlternatingForms
 local notation "𝔽" => ZMod 2
 universe u
@@ -32,4 +32,4 @@ theorem nonbasic (V : Type u) [AddCommGroup V] [Module 𝔽 V] [Fintype V] :
   intro W _ _ _ g hg hz hs a b hzero hnon
   exact CubicSimpleCore.simple_core hg hz hs hzero hnon
 
-end AffineSixteen.ClassicalCubic
+end AffineEvenCounts.ClassicalCubic

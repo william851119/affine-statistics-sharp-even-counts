@@ -17,7 +17,7 @@ a single union of parallel fibers realizing at least the finite rank quotient.
 
 @[expose] public section
 
-namespace AffineSixteen.Attainment
+namespace AffineEvenCounts.Attainment
 
 local notation "𝔽" => ZMod 2
 
@@ -131,4 +131,4 @@ theorem exists_rank_product_lower {n d k j : ℕ} (hkd : k ≤ d) (hdn : d ≤ n
   rw [hswap]
   simpa only [RankProducts.basisProbability, beta, show d - (d - k) = k by omega] using h
 
-end AffineSixteen.Attainment
+end AffineEvenCounts.Attainment

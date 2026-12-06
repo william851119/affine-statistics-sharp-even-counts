@@ -7,7 +7,7 @@ public import CubicAnchor
 function. Both quadratics restrict to odd tables on a common plane. -/
 
 @[expose] public section
-namespace AffineSixteen.QuadraticCorrelation
+namespace AffineEvenCounts.QuadraticCorrelation
 open scoped BigOperators Classical
 open CubicRows CubicEight BasicCubic AlternatingForms ClassicalPhases
 local notation "𝔽" => ZMod 2
@@ -129,4 +129,4 @@ theorem rank_four_row {f g h : V → 𝔽} (hf : HasDegreeLE 2 f) (hh : HasDegre
     rw [corr_cycle,corr_cycle]
     exact two_nonaffine hh hf ha hn g
 
-end AffineSixteen.QuadraticCorrelation
+end AffineEvenCounts.QuadraticCorrelation

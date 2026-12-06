@@ -10,7 +10,7 @@ of the triple of directions gives the nonclassical two-point estimate. -/
 
 @[expose] public section
 open scoped BigOperators
-namespace AffineSixteen.TwoPoint
+namespace AffineEvenCounts.TwoPoint
 
 variable {V : Type*} [AddCommGroup V] [Fintype V]
 
@@ -277,4 +277,4 @@ theorem nonclassical_upper (binary : ∀ x : V, x+x=0) {r : ℕ} (hr : 4 ≤ r)
       one_mul, pow_zero, pow_one, δ]
     ring
 
-end AffineSixteen.TwoPoint
+end AffineEvenCounts.TwoPoint

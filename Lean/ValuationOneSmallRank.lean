@@ -10,7 +10,7 @@ import Mathlib.Tactic.Linarith
 of the every-even-count theorem. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.SmallRank
+namespace AffineEvenCounts.ValuationOne.SmallRank
 open ClassicalPhases HyperplaneLift Residuals RankDomination
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -245,4 +245,4 @@ theorem two_row_envelope [Fintype V] {m : ℕ} {Q : V → 𝕋} (hp : HasDegreeL
     rw [twoRows_mass,joint_row_mass L K hLK,← row_dyadic]
     linarith
 
-end AffineSixteen.ValuationOne.SmallRank
+end AffineEvenCounts.ValuationOne.SmallRank

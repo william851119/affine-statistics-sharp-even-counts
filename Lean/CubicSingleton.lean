@@ -5,7 +5,7 @@ public import CubicSimple
 /-! Singleton representatives of odd truth tables on a three-space. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicSingleton
+namespace AffineEvenCounts.CubicSingleton
 open scoped BigOperators Classical
 open CubicEight
 local notation "𝔽" => ZMod 2
@@ -28,4 +28,4 @@ theorem representative {f : E → 𝔽} (hf : oddTable f) :
     _ = f x+((l x+l x)+(b+b)) := by simp only [TopForm.binary_add_self,add_zero]
     _ = _ := by abel
 
-end AffineSixteen.CubicSingleton
+end AffineEvenCounts.CubicSingleton

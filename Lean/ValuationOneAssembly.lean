@@ -8,7 +8,7 @@ public import CharacteristicResidual
 /-! The valuation-one reduction for the finite affine intersection statistic. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne
+namespace AffineEvenCounts.ValuationOne
 
 open Residuals RankDomination SmallRank
 
@@ -94,4 +94,4 @@ theorem valuation_one_of_nonsimple_bias (hb : NonsimpleBias V) {c : ℕ} (hc : 0
   exact nearTop_all_degrees_of_inputs TopForm.binary_add_self (inputs_of_nonsimple_bias hb)
     (c+1) (by omega) P hP
 
-end AffineSixteen.ValuationOne
+end AffineEvenCounts.ValuationOne

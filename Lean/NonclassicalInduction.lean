@@ -9,7 +9,7 @@ import Mathlib.Tactic.Ring
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.Nonclassical
+namespace AffineEvenCounts.Nonclassical
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
 
@@ -166,4 +166,4 @@ theorem robust_of_rank_one (rankOne : RankOneStep V) {c r : ℕ} (hcr : c+4 ≤ 
     strongBound r (c+2) P :=
   (all_cases rankOne c r P hcr h0 hp).2 hn
 
-end AffineSixteen.Nonclassical
+end AffineEvenCounts.Nonclassical

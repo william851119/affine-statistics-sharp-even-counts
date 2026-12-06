@@ -6,7 +6,7 @@ import Mathlib.Tactic.IntervalCases
 /-! Mixed correlations of three odd Boolean functions on a three-space. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicEight
+namespace AffineEvenCounts.CubicEight
 open scoped BigOperators Classical
 local notation "𝔽" => ZMod 2
 abbrev E := Point 3
@@ -162,4 +162,4 @@ theorem three_odd_tables {f g h : E → 𝔽} (hf : oddTable f) (hg : oddTable g
   rw [← abs_correlation_twist f g h l a b c]
   exact normalized_local ha hb hc
 
-end AffineSixteen.CubicEight
+end AffineEvenCounts.CubicEight

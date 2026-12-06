@@ -6,7 +6,7 @@ public import BinaryExterior
 /-! The hyperplane splitting and polar formula (50) for basic cubics. -/
 
 @[expose] public section
-namespace AffineSixteen.BasicCubic
+namespace AffineEvenCounts.BasicCubic
 open ClassicalPhases AlternatingForms ValuationOne
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -191,4 +191,4 @@ theorem basic_low_slice {f : V → 𝔽} (hf : HasDegreeLE 3 f) (hz : f 0=0)
   obtain ⟨hH,hq,_⟩ := basic_slices hf h5 hL hw hu
   refine ⟨L,u,hu,hw,?_⟩; by_contra hs; linarith [split_nonzero hz hu hH hq hs]
 
-end AffineSixteen.BasicCubic
+end AffineEvenCounts.BasicCubic

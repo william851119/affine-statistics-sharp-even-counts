@@ -6,7 +6,7 @@ public import NormalCounts
 /-! The exceptional binary polynomials in the classical derivative induction. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 open scoped Classical
 abbrev Bit := ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module Bit V]
@@ -25,4 +25,4 @@ def Exceptional (r c : ℕ) (f : V → Bit) : Prop :=
 noncomputable def hitFraction [Fintype V] (c : ℕ) (f : V → Bit) : ℚ :=
   uniformFraction (fun v : Fin c → V => cubeDiff (List.ofFn v) f 0 = 1)
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

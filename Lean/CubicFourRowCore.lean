@@ -7,7 +7,7 @@ import Mathlib.Tactic.LinearCombination
 decomposition for a negative rank-two derivative. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicFourRowCore
+namespace AffineEvenCounts.CubicFourRowCore
 open scoped BigOperators Classical
 open CubicRows CubicEight BasicCubic AlternatingForms ClassicalPhases QuadraticCorrelation
 local notation "𝔽" => ZMod 2
@@ -184,4 +184,4 @@ theorem nonsimple_core {f : B×W → 𝔽} (hf : HasDegreeLE 3 f) (h0 : f 0=0)
   rw [four_row_formula R hz hn]
   linarith [(abs_le.mp hm).1]
 
-end AffineSixteen.CubicFourRowCore
+end AffineEvenCounts.CubicFourRowCore

@@ -24,7 +24,7 @@ maximum in full ambient dimension.
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 /-- The binary vector space with `n` coordinates. -/
 abbrev Point (n : ℕ) := Fin n → ZMod 2
@@ -167,4 +167,4 @@ theorem full_count_rank_product_exact {n d : ℕ} (hdn : d ≤ n) :
       ((Finset.mem_range.mp hi).trans_le (Nat.sub_le n d))
   simpa [Nat.sub_add_cancel hdn, hpos.ne'] using full_count_exact hdn
 
-end AffineSixteen
+end AffineEvenCounts

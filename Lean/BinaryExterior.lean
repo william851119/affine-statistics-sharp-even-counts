@@ -10,7 +10,7 @@ quartic forms. -/
 
 @[expose] public section
 open scoped BigOperators
-namespace AffineSixteen.AlternatingForms.BinaryExterior
+namespace AffineEvenCounts.AlternatingForms.BinaryExterior
 open QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V W : Type*} [AddCommGroup V] [Module 𝔽 V] [AddCommGroup W] [Module 𝔽 W]
@@ -396,5 +396,5 @@ theorem basic_split_restriction (G : Form V 3) (hn : G≠0) (hs : ¬ IsSimple G)
   rw [←hrr,hd] at hh
   omega
 
-end AffineSixteen.AlternatingForms.BinaryExterior
+end AffineEvenCounts.AlternatingForms.BinaryExterior
 

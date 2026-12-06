@@ -7,7 +7,7 @@ public import BasicCubic
 /-! The stronger common-cubic bound for a nonzero nonsimple leading form. -/
 
 @[expose] public section
-namespace AffineSixteen.CommonCubic
+namespace AffineEvenCounts.CommonCubic
 open scoped BigOperators Classical
 open CubicEight ClassicalPhases AlternatingForms MixedQuadraticRows
 local notation "𝔽" => ZMod 2
@@ -133,4 +133,4 @@ theorem nonsimple_top [Fintype V] {f g h : V → 𝔽}
   · simpa only [Fintype.expect_const,Submodule.subtype_apply] using
       Finset.expect_le_expect (s := Finset.univ) (fun v _ => (bounds v).2)
 
-end AffineSixteen.CommonCubic
+end AffineEvenCounts.CommonCubic

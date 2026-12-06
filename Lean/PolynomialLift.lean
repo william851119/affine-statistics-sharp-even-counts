@@ -13,7 +13,7 @@ each finite-difference coefficient controls the degree of its dyadic lift. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 variable {V T : Type*} [AddCommGroup V] [AddCommGroup T]
 
@@ -280,4 +280,4 @@ theorem split_double_on_space [Module (ZMod 2) V] [FiniteDimensional (ZMod 2) V]
     hQ.compHom e.toAddMonoidHom, by simpa using hC0, by simpa using hQ0,
     fun x => h2 (e x), fun x => by simpa using h (e x)⟩
 
-end AffineSixteen
+end AffineEvenCounts

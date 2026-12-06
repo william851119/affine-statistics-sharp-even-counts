@@ -10,7 +10,7 @@ stronger bound off the exceptional family. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 variable {V : Type*} [AddCommGroup V] [Module Bit V] [Fintype V]
 
 omit [Module Bit V] in
@@ -105,4 +105,4 @@ theorem sharp_hitFraction {r c : ℕ} (hc : 2 ≤ c) (hcr : c+2 ≤ r) {f : V �
     have hpos : 0 ≤ (1/(2:ℚ)^r)*(1+1/(2:ℚ)^(a+1)) := by positivity
     nlinarith [mul_nonneg hb hpos]
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

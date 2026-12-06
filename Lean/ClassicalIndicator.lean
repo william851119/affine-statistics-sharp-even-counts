@@ -10,7 +10,7 @@ import Mathlib.Tactic.Positivity
 /-! Top differentials and exact cube counts of binary kernel indicators. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 open scoped Classical
 open AlternatingForms
 
@@ -219,4 +219,4 @@ theorem kernel_diff_of_sup {r s : ℕ} (L : V →ₗ[Bit] Point r) (J : V →ₗ
   by_cases h₁ : x ∈ L.ker <;> by_cases h₂ : x+a ∈ L.ker <;>
     simp_all [SmallSupport.sub_bitSpace]
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

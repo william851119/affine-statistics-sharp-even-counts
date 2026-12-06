@@ -5,7 +5,7 @@ public import QuarticSelectors
 /-! The quartic and quadratic obstructions on the common selector kernel. -/
 
 @[expose] public section
-namespace AffineSixteen.AlternatingForms.QuarticTensor.TransverseModel
+namespace AffineEvenCounts.AlternatingForms.QuarticTensor.TransverseModel
 open BinaryExterior QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V] {F : Form V 4}
@@ -162,4 +162,4 @@ theorem zero_selector_nonbasic (M : TransverseModel F) (hs : ∀ a, ¬IsSimple (
   · exact M.zero_row_ne ht hl hz
   · exact hQ (M.zero_basic hx ht hl hB)
 
-end AffineSixteen.AlternatingForms.QuarticTensor.TransverseModel
+end AffineEvenCounts.AlternatingForms.QuarticTensor.TransverseModel

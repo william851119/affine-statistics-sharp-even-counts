@@ -6,7 +6,7 @@ public import ClassicalQuarticFactor
 /-! The analytic estimate for a quartic whose top is the divided square of a rank-six form. -/
 
 @[expose] public section
-namespace AffineSixteen.QuarticDividedSquare
+namespace AffineEvenCounts.QuarticDividedSquare
 open ClassicalPhases AlternatingForms AlternatingForms.BinaryExterior ValuationOne SymplecticPair
 open BasicCubic hiding pair
 open scoped Classical BigOperators
@@ -189,4 +189,4 @@ theorem lower {f : V → 𝔽} (hf : HasDegreeLE 4 f) (hz : f 0=0) {B : Form V 2
     change 1-2*hitFraction 2 (diff a f)=1-2*hitFraction 2 (fun x => diff a f x-f a); rw [hitFraction_sub_const 1]
   rw [eq]; linarith [bad_density hf hz he hr]
 
-end AffineSixteen.QuarticDividedSquare
+end AffineEvenCounts.QuarticDividedSquare

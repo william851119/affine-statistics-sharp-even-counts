@@ -6,7 +6,7 @@ public import NoFactorCount
 
 @[expose] public section
 open scoped BigOperators
-namespace AffineSixteen.AlternatingForms.QuarticIncidence
+namespace AffineEvenCounts.AlternatingForms.QuarticIncidence
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -243,4 +243,4 @@ theorem wedge_radical_iff {d : ℕ} (l : Module.Dual 𝔽 V) {a : V} (ha : l a=0
     rw [wedge_cons,ha,zero_mul,zero_add]
   rw [mem_radical,he]
 
-end AffineSixteen.AlternatingForms.QuarticIncidence
+end AffineEvenCounts.AlternatingForms.QuarticIncidence

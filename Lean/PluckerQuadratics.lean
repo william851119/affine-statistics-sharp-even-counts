@@ -10,7 +10,7 @@ form, and the resulting density bound on a linear family of forms. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.AlternatingForms
+namespace AffineEvenCounts.AlternatingForms
 local notation "𝔽" => ZMod 2
 variable {V W : Type*} [AddCommGroup V] [Module 𝔽 V] [AddCommGroup W] [Module 𝔽 W]
 
@@ -134,4 +134,4 @@ theorem family_simple_three_quarters {r : ℕ} [FiniteDimensional 𝔽 V] [Finty
     simp [S, supportPoints]
   omega
 
-end AffineSixteen.AlternatingForms
+end AffineEvenCounts.AlternatingForms

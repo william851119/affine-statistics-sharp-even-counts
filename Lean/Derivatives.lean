@@ -11,13 +11,13 @@ import Mathlib.Tactic.Ring
 
 For a binary-valued additive functional, the iterated ordinary difference of
 its integral kernel indicator detects precisely the tuples on which every
-evaluation is one. Summing over a finite set gives the integer identity behind
-equation (7.1) of *Affine intersections divisible by sixteen*.
+evaluation is one. Summing over a finite family of functionals gives an exact
+formula for the iterated difference of their weighted kernel count.
 -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 variable {V : Type*} [AddCommGroup V]
 
@@ -130,4 +130,4 @@ theorem weighted_equation_difference {ι : Type*} (s : Finset ι) (w : ι → �
   rw [hbit]
   split_ifs <;> ring
 
-end AffineSixteen
+end AffineEvenCounts

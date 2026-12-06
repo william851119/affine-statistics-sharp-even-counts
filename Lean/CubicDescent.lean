@@ -6,7 +6,7 @@ public import CubicRobust
 modulo a linear summand or cuts the signed two-direction average by four. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicDescent
+namespace AffineEvenCounts.CubicDescent
 open scoped BigOperators Classical
 open ClassicalPhases CubicRows CubicEight
 local notation "𝔽" => ZMod 2
@@ -145,4 +145,4 @@ theorem cancel_or_descend [Fintype V] {f : V → 𝔽} (hf : HasDegreeLE 3 f) (h
   rw [he] at hh
   exact hh
 
-end AffineSixteen.CubicDescent
+end AffineEvenCounts.CubicDescent

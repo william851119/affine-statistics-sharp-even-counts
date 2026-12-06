@@ -8,7 +8,7 @@ import Mathlib.Tactic.Linarith
 /-! Cubic sign estimates and their averaged quartic consequence (32). -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.Quartic
+namespace AffineEvenCounts.ValuationOne.Quartic
 open ClassicalPhases HyperplaneRows HyperplaneLift Residuals SmallRank AlternatingForms
 open scoped Classical
 local notation "𝔽" => ZMod 2
@@ -195,4 +195,4 @@ theorem quartic_no_factor (H : ClassicalNonsimpleCubic V) {P : V → 𝕋} (hp :
     IsSimple ((TopForm.alternating hp hd).curryLeft a)) (fun _ h => h.2)
   linarith
 
-end AffineSixteen.ValuationOne.Quartic
+end AffineEvenCounts.ValuationOne.Quartic

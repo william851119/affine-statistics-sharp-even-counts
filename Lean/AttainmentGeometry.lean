@@ -16,7 +16,7 @@ makes all fibers in that flat have the same cardinality.
 
 @[expose] public section
 
-namespace AffineSixteen.Attainment
+namespace AffineEvenCounts.Attainment
 
 local notation "𝔽" => ZMod 2
 
@@ -125,4 +125,4 @@ theorem card_inter_parallelUnion {n m d : ℕ} (b : Fin m → Module.Dual 𝔽 (
       rw [Nat.card_congr shiftTarget, hker]
       simp
 
-end AffineSixteen.Attainment
+end AffineEvenCounts.Attainment

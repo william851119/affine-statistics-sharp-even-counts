@@ -6,7 +6,7 @@ public import ClassicalInduction
 /-! The vanishing-hyperplane branch of the nonsimple quartic estimate. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalQuarticFactor
+namespace AffineEvenCounts.ClassicalQuarticFactor
 open ClassicalPhases AlternatingForms ValuationOne BasicCubic
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -165,4 +165,4 @@ theorem factor_lower {f : V → 𝔽} (hf : HasDegreeLE 4 f) (hz : f 0=0)
       apply Finset.le_expect Finset.univ_nonempty; intro y _; exact nonbasic _ (hp y) (hpn y) (ht y ▸ hr)
     linarith
 
-end AffineSixteen.ClassicalQuarticFactor
+end AffineEvenCounts.ClassicalQuarticFactor

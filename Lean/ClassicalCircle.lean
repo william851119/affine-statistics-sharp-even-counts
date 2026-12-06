@@ -5,7 +5,7 @@ public import ClassicalIndicator
 /-! Identifying a two-torsion circle phase with a binary polynomial. -/
 
 @[expose] public section
-namespace AffineSixteen.ClassicalPhases
+namespace AffineEvenCounts.ClassicalPhases
 
 variable {V : Type*} [AddCommGroup V]
 
@@ -45,4 +45,4 @@ theorem halfProbability_eq_hitFraction [Fintype V] {P : V → TopForm.Circle}
   unfold halfProbability hitFraction
   simp only [circle_cube_eq_half_iff h₂]
 
-end AffineSixteen.ClassicalPhases
+end AffineEvenCounts.ClassicalPhases

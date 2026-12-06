@@ -8,7 +8,7 @@ import Mathlib.Tactic.LinearCombination
 of a cubic with a three-dimensional essential quotient. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicSimpleSlices
+namespace AffineEvenCounts.CubicSimpleSlices
 open scoped BigOperators Classical
 open CubicEight CubicFourRowCore CubicRows CubicSingleton ClassicalPhases AlternatingForms BasicCubic
 local notation "𝔽" => ZMod 2
@@ -135,4 +135,4 @@ theorem all_rows {f : B×W → 𝔽} (hf : HasDegreeLE 3 f)
   exact (eq_neg_of_add_eq_zero_left (by rw [← add_assoc,← add_assoc]; exact sumRule)).trans
     (SmallSupport.neg_bitSpace _)
 
-end AffineSixteen.CubicSimpleSlices
+end AffineEvenCounts.CubicSimpleSlices

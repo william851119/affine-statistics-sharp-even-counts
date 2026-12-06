@@ -7,13 +7,13 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
-/-! Numerical portion of the constant-double stopping argument in Section 6 of
-*Affine intersections divisible by sixteen*. The terminal bounds and the
-transition probabilities are hypotheses of the stopped-average comparison. -/
+/-! Rational estimates for the stopping argument when the doubled phase is
+constant. The terminal bounds and the transition probabilities control the
+average at the stopping time. -/
 
 @[expose] public section
 
-namespace AffineSixteen.Stopping
+namespace AffineEvenCounts.Stopping
 
 /-- The two-difference target and the upper bound for a nonexceptional terminal
 state, with `h = 2⁻⁽ᵏ⁺²⁾`. -/
@@ -100,4 +100,4 @@ theorem stoppedAverage_lt {h w avg : ℚ} (m : ℕ) (hh : 0 < h) (hsmall : h ≤
     _ < twoPointTarget h * tailProduct h m :=
       mul_lt_mul_of_pos_left (tailProduct_gt m hh (by linarith)) hb
 
-end AffineSixteen.Stopping
+end AffineEvenCounts.Stopping

@@ -15,7 +15,7 @@ fixed simple contraction. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.AlternatingForms
+namespace AffineEvenCounts.AlternatingForms
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
 
@@ -242,4 +242,4 @@ theorem no_factor_contraction_density {r : ℕ} (F : Form V (r+3)) (hn : F≠0)
     change d ≤ 5*d/2-2*d^2
     nlinarith [mul_nonneg hd.le (sub_nonneg.mpr hd1)]
 
-end AffineSixteen.AlternatingForms
+end AffineEvenCounts.AlternatingForms

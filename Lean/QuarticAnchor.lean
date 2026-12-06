@@ -7,7 +7,7 @@ public import ExteriorDimension
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.AlternatingForms.QuarticIncidence
+namespace AffineEvenCounts.AlternatingForms.QuarticIncidence
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V] [Fintype V]
 
@@ -239,4 +239,4 @@ theorem simple_anchor_incidence (F : Form V 4) {a : V} (hs : IsSimple (F.curryLe
     have hh : (E.card:ℚ)≤5 := by exact_mod_cast pencil_too_few F K hs.2 hn (by omega)
     linarith
 
-end AffineSixteen.AlternatingForms.QuarticIncidence
+end AffineEvenCounts.AlternatingForms.QuarticIncidence

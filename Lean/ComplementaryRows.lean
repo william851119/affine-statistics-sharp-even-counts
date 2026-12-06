@@ -12,7 +12,7 @@ that argument plus the complementary direction. -/
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ValuationOne.ComplementaryRows
+namespace AffineEvenCounts.ValuationOne.ComplementaryRows
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => TopForm.Circle
 variable {V W : Type*} [AddCommGroup V] [Module 𝔽 V] [AddCommGroup W] [Module 𝔽 W]
@@ -190,4 +190,4 @@ theorem factor_rows [Fintype V] {k : ℕ} (L : V →ₗ[𝔽] 𝔽) (u : V) (hu 
   change other + (zeroMean-other)*dyadic (k+2) = dyadic (k+2)*zeroMean + (1-dyadic (k+2))*other
   ring
 
-end AffineSixteen.ValuationOne.ComplementaryRows
+end AffineEvenCounts.ValuationOne.ComplementaryRows

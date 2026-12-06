@@ -8,7 +8,7 @@ public import TopForm
 polynomial. At the top order its difference is the product of the row bits. -/
 
 @[expose] public section
-namespace AffineSixteen.HyperplaneLift
+namespace AffineEvenCounts.HyperplaneLift
 
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -91,4 +91,4 @@ theorem low_double_reduction [Module 𝔽 V] [FiniteDimensional 𝔽 V]
   dsimp only
   rw [hasDegreeLE_iff_cubeDiff.mp hQ (List.ofFn a) (by simp) 0, add_zero]
 
-end AffineSixteen.HyperplaneLift
+end AffineEvenCounts.HyperplaneLift

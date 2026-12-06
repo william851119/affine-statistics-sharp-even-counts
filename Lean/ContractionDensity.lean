@@ -12,7 +12,7 @@ simple contractions. -/
 
 @[expose] public section
 
-namespace AffineSixteen.AlternatingForms
+namespace AffineEvenCounts.AlternatingForms
 
 local notation "𝔽" => ZMod 2
 variable {V : Type*} [AddCommGroup V] [Module 𝔽 V]
@@ -197,8 +197,7 @@ private theorem count_without_vanishing_hyperplane [Finite V] [FiniteDimensional
     exact (Nat.mul_le_mul hcard (Nat.pow_le_pow_right (by decide) (by omega : r+1 ≤ r+3))).trans
       (radical_card_mul_pow_le F hn)
 
-/-- Lemma 4.1 of *Affine intersections divisible by sixteen* and Lemma 3.2
-of the divisible-by-four proof. For a nonzero nonsimple form of order `r+2`,
+/-- For a nonzero nonsimple alternating form of order `r+2`,
 the fraction of simple or zero contractions is at most `2^(-r)`. -/
 theorem few_simple_contractions {r : ℕ} [Finite V] [FiniteDimensional 𝔽 V]
     (F : Form V (r+2)) (hn : F ≠ 0) (hns : ¬ IsSimple F) :
@@ -243,4 +242,4 @@ theorem uniformFraction_few_simple_contractions {r : ℕ} [Fintype V] [FiniteDim
   rw [one_mul]
   exact_mod_cast h
 
-end AffineSixteen.AlternatingForms
+end AffineEvenCounts.AlternatingForms

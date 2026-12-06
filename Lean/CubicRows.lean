@@ -7,7 +7,7 @@ public import ClassicalInduction
 directional derivative of a cubic. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicRows
+namespace AffineEvenCounts.CubicRows
 open scoped BigOperators Classical
 open CubicEight ClassicalPhases
 local notation "𝔽" => ZMod 2
@@ -98,4 +98,4 @@ theorem four_row_formula (F : B → W → 𝔽) {a : W} {b : 𝔽}
     hI.1,hI.2.1,hI.2.2,hJ.1,hJ.2.1,hJ.2.2,hK.1,hK.2.1,hK.2.2,h₁,h₂,h₃,h₄,h₅]
   ring
 
-end AffineSixteen.CubicRows
+end AffineEvenCounts.CubicRows

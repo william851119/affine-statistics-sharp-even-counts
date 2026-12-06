@@ -6,7 +6,7 @@ public import QuadraticFourTable
 elliptic quadratic on four binary coordinates. -/
 
 @[expose] public section
-namespace AffineSixteen.QuadraticFour.Certificate
+namespace AffineEvenCounts.QuadraticFour.Certificate
 abbrev Row := Fin 16 × Fin 16
 
 def same (m : ℕ) (p : Row) : Prop :=
@@ -38,4 +38,4 @@ theorem coloring_count (c : Fin 1024) (h0 : table c.val≠0) (hq : table c.val�
   revert c
   decide +kernel
 
-end AffineSixteen.QuadraticFour.Certificate
+end AffineEvenCounts.QuadraticFour.Certificate

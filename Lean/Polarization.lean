@@ -14,7 +14,7 @@ additive polynomial. Directions are sampled independently with replacement. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 variable {V T : Type*} [AddCommGroup V] [AddCommGroup T]
 
@@ -185,4 +185,4 @@ theorem halfProbability_one_le [Fintype V] {r : ℕ} {P : V → AddCircle (1 : �
     (div_le_iff₀ (by positivity)).mpr (by simpa [mul_comm] using hm')
   linarith
 
-end AffineSixteen
+end AffineEvenCounts

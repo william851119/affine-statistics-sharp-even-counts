@@ -9,7 +9,7 @@ import Mathlib.Tactic.Linarith
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ValuationOne.AlternatingBias
+namespace AffineEvenCounts.ValuationOne.AlternatingBias
 open AlternatingForms ComplementaryRows SmallRank RankDomination Residuals
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => TopForm.Circle
@@ -188,4 +188,4 @@ theorem all_degrees_of_quartic
       exact factor_step ih P hp hd h0 he hc hn hs Y hy hz
     · exact no_factor_step (ih W) P hp hd h0 he hc hn (fun Y hy hz => h ⟨Y,hy,hz⟩)
 
-end AffineSixteen.ValuationOne.AlternatingBias
+end AffineEvenCounts.ValuationOne.AlternatingBias

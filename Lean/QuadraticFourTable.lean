@@ -6,7 +6,7 @@ public import QuadraticFour
 binary coordinates. A table has one bit per point, in coordinate order. -/
 
 @[expose] public section
-namespace AffineSixteen.QuadraticFour
+namespace AffineEvenCounts.QuadraticFour
 open ClassicalPhases
 local notation "𝔽" => ZMod 2
 
@@ -171,4 +171,4 @@ theorem normal_form {q : Space → 𝔽} (hq : HasDegreeLE 2 q) (h0 : q 0=0)
     rw [←he,←he,map_add,ha,add_zero]
   exact ⟨LinearEquiv.ofInjectiveOfFinrankEq M hi rfl,he⟩
 
-end AffineSixteen.QuadraticFour
+end AffineEvenCounts.QuadraticFour

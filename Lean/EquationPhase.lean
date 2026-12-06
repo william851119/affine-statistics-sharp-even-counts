@@ -12,7 +12,7 @@ Ordinary differences measure the mass of the simultaneous one-cell. -/
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 open Complementarity
 
@@ -130,4 +130,4 @@ theorem equationCountProbability_le_half {n c k j : ℕ} (hj : Odd j)
     push_cast
     exact dyadicPhase_odd c k j hj))
 
-end AffineSixteen
+end AffineEvenCounts

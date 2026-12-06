@@ -9,7 +9,7 @@ import Mathlib.Tactic.Ring
 /-! The first two positive binary support weights, using affine cube markers. -/
 
 @[expose] public section
-namespace AffineSixteen.SmallSupport
+namespace AffineEvenCounts.SmallSupport
 
 open scoped symmDiff Classical
 
@@ -224,10 +224,9 @@ theorem second_support_structure {r : ℕ} (hr : 0 < r) {P : V → Bit} (hp : Ha
     exact Or.inr ⟨H, supportPoints R, hH, hK, hcnt,
       Nat.eq_of_mul_eq_mul_left (by positivity) (hcnt.trans hcK.symm), residual_symmDiff P H⟩
 
-/-- Lemma 3.1 of *Affine intersections divisible by four*. Multiplying out
-the densities gives an integral statement for every finite binary space. At
-the second weight, if zero lies in the support, the ordered triple density
-is exactly the square of `2⁻ʳ`. -/
+/-- A nonempty support of density below `7 / (4 * 2^r)` has density
+`1 / 2^r` or `3 / (2 * 2^r)`. In the second case, if zero belongs to
+the support, the ordered triple density is the square of `1 / 2^r`. -/
 theorem small_support_gap {r : ℕ} (hr : 0 < r) {P : V → Bit} (hp : HasDegreeLE r P)
     (hne : ∃ x, P x ≠ 0) (hs : 4 * (2^r * (supportPoints P).card) < 7 * Fintype.card V) :
     (AffineFiber r (supportPoints P) ∧ 2^r * (supportPoints P).card = Fintype.card V) ∨
@@ -305,4 +304,4 @@ theorem small_support_gap {r : ℕ} (hr : 0 < r) {P : V → Bit} (hp : HasDegree
             tripleCount (supportPoints P) := by simp [tripleCount]
       rw [he, htrip, ← hcnt, mul_pow]
 
-end AffineSixteen.SmallSupport
+end AffineEvenCounts.SmallSupport

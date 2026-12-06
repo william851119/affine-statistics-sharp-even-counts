@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 /-! Deleting and toggling the all-one direction row of a lifted hyperplane. -/
 
 @[expose] public section
-namespace AffineSixteen.RankOneRows
+namespace AffineEvenCounts.RankOneRows
 open HyperplaneLift
 local notation "𝔽" => ZMod 2
 local notation "𝕋" => AddCircle (1 : ℝ)
@@ -176,4 +176,4 @@ theorem low_probability_toggled [Fintype V] {d r : ℕ}
   obtain ⟨f,hf,hf0,h⟩ := low_binary_cubes Q hq h0 hd hdr
   exact ⟨f,hf,hf0,toggle_probability L he Q h⟩
 
-end AffineSixteen.RankOneRows
+end AffineEvenCounts.RankOneRows

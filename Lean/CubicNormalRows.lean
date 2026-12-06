@@ -5,7 +5,7 @@ public import CubicDegenerate
 /-! The nonexceptional cubic estimate after splitting a negative quadratic derivative. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicRows
+namespace AffineEvenCounts.CubicRows
 open ClassicalPhases ClassicalTwoPoint CubicEight
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -61,4 +61,4 @@ theorem corr_nonexceptional (f : B×W → 𝔽) (hf : HasDegreeLE 3 f) (h0 : f 0
   rw [four_row_formula R hz hn]
   linarith [corr_lower (R 0) (R 0) (R 0)]
 
-end AffineSixteen.CubicRows
+end AffineEvenCounts.CubicRows

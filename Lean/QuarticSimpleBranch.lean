@@ -8,7 +8,7 @@ public import QuarticAnchorBias
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.ClassicalQuartic
+namespace AffineEvenCounts.ClassicalQuartic
 open AlternatingForms ClassicalPhases BasicCubic CubicPairing
 
 local notation "𝔽" => ZMod 2
@@ -153,4 +153,4 @@ theorem simple_contraction_bound (hB : NonbasicBound V) {f : V → 𝔽} (hf : H
       exact (ValuationOne.dyadic_pos _).le
     · exact hnon
 
-end AffineSixteen.ClassicalQuartic
+end AffineEvenCounts.ClassicalQuartic

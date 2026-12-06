@@ -8,7 +8,7 @@ biases on distinct rows is bounded by the square of the largest Walsh
 coefficient of the shared four-dimensional quadratic. -/
 
 @[expose] public section
-namespace AffineSixteen.MixedQuadraticRows
+namespace AffineEvenCounts.MixedQuadraticRows
 open scoped BigOperators Classical
 open CubicRows CubicEight ClassicalPhases
 local notation "𝔽" => ZMod 2
@@ -199,4 +199,4 @@ theorem basic_mixed (F G H : 𝔽 → W → 𝔽) (q : W → 𝔽) (hq : Flat q)
     rw [char_abs]
   · exact row_product F G H q hq hf hg hh hF hG hH
 
-end AffineSixteen.MixedQuadraticRows
+end AffineEvenCounts.MixedQuadraticRows

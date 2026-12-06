@@ -5,12 +5,12 @@ public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.NormNum
 public import Mathlib.Tactic.Positivity
 
-/-! The two finite rank-product expressions in the manuscripts have the same
-value. The proof uses only finite products over the rationals. -/
+/-! Finite products over the rationals show that the two rank-probability
+ratios obtained by exchanging the codimensions are equal. -/
 
 @[expose] public section
 
-namespace AffineSixteen.RankProducts
+namespace AffineEvenCounts.RankProducts
 
 /-- The ordered-basis probability, definitionally the same product as
 the `beta` in the challenge statements. -/
@@ -72,4 +72,4 @@ theorem codimension_quotient_eq {n d k : ℕ} (hkd : k ≤ d) (hdn : d ≤ n) :
   rw [basisProbability_eq_block k (d - k)] at h
   convert h using 2 <;> congr 1 <;> omega
 
-end AffineSixteen.RankProducts
+end AffineEvenCounts.RankProducts

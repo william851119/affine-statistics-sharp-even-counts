@@ -10,7 +10,7 @@ public import ValuationOneAssembly
 /-! The signed-weight valuation event in Theorem 1.1, equation (1). -/
 
 @[expose] public section
-namespace AffineSixteen.SignedValuation
+namespace AffineEvenCounts.SignedValuation
 open Complementarity
 
 /-- An integer has finite two-adic valuation `k` when its odd part is integral and odd. -/
@@ -95,4 +95,4 @@ theorem upper_of_nonsimple_bias (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (h
       ⟨phase_degree _ _,phase_zero _ _,(phase_is_complementary _ _).2⟩
   · exact Nonclassical.sharp_of_rank_one Nonclassical.rank_one_step (by omega) (phase_zero _ _) (phase_degree _ _)
 
-end AffineSixteen.SignedValuation
+end AffineEvenCounts.SignedValuation

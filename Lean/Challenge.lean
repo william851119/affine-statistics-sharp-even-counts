@@ -18,7 +18,7 @@ once by their point sets.
 
 @[expose] public section
 
-namespace AffineSixteen
+namespace AffineEvenCounts
 
 /-- The binary vector space with `n` coordinates. -/
 abbrev Point (n : ℕ) := Fin n → ZMod 2
@@ -70,4 +70,4 @@ theorem sharp_affine_statistics (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (h
         (beta d (d - k) / beta n (d - k))) := by
   sorry
 
-end AffineSixteen
+end AffineEvenCounts

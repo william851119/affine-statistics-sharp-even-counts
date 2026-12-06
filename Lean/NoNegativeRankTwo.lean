@@ -9,7 +9,7 @@ public import QuadraticFourCounts
 /-! The nonbasic cubic branch with no negative rank-two derivative. -/
 
 @[expose] public section
-namespace AffineSixteen.NoNegativeRankTwo
+namespace AffineEvenCounts.NoNegativeRankTwo
 open ClassicalPhases AlternatingForms CubicEight CubicAnchor CubicQuadraticCore CubicLinearCore
 open scoped Classical BigOperators
 local notation "𝔽" => ZMod 2
@@ -101,4 +101,4 @@ theorem nonbasic_lower {f : V→𝔽} (hf : HasDegreeLE 3 f) (h0 : f 0=0)
     -35/256≤correlation f f f :=
   bound_of_counts (fun _ hq hz hb => QuadraticFour.survivor_counts hq hz hb) QuadraticFour.coloring_bound hf h0 hr hn
 
-end AffineSixteen.NoNegativeRankTwo
+end AffineEvenCounts.NoNegativeRankTwo

@@ -9,7 +9,7 @@ import Mathlib.Tactic.Linarith
 preserves its Boolean difference and permutes the nonzero hyperplane rows. -/
 
 @[expose] public section
-namespace AffineSixteen.HyperplaneRows
+namespace AffineEvenCounts.HyperplaneRows
 open SmallSupport (vertexMap cube_sum)
 
 local notation "𝔽" => ZMod 2
@@ -225,4 +225,4 @@ theorem clipped_joint_identity [Fintype V] (L : V →ₗ[𝔽] 𝔽) {u : V} (hu
   field_simp
   ring
 
-end AffineSixteen.HyperplaneRows
+end AffineEvenCounts.HyperplaneRows

@@ -7,7 +7,7 @@ public import QuadraticCorrelation
 /-! The nonzero quadratic core after a negative rank-four derivative. -/
 
 @[expose] public section
-namespace AffineSixteen.CubicQuadraticCore
+namespace AffineEvenCounts.CubicQuadraticCore
 open CubicEight CubicAnchor ClassicalPhases CommonCubic ValuationOne AlternatingForms
 open scoped BigOperators Classical
 local notation "𝔽" => ZMod 2
@@ -112,4 +112,4 @@ theorem quadratic_core (f : U×V → 𝔽) (hf : HasDegreeLE 3 f) (h0 : HasDegre
   simp only [Finset.expect_add_distrib,← Finset.mul_expect,S,survival_probability,hb] at t
   rw [correlation_rows]; exact (by linarith [kernel_survival q L] : -35/256 ≤ 𝔼 i, 𝔼 j, correlation (F i) (F j) (F (i+j)))
 
-end AffineSixteen.CubicQuadraticCore
+end AffineEvenCounts.CubicQuadraticCore

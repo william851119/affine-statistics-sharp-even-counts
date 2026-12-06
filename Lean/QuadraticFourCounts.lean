@@ -7,7 +7,7 @@ public import CubicLinearWhole
 
 @[expose] public section
 open scoped BigOperators Classical
-namespace AffineSixteen.QuadraticFour
+namespace AffineEvenCounts.QuadraticFour
 open CubicEight CubicLinearCore Certificate
 local notation "𝔽" => ZMod 2
 
@@ -150,4 +150,4 @@ theorem coloring_bound : CubicLinearWhole.ColoringBound := by
     tauto)
   exact ht.trans_le good
 
-end AffineSixteen.QuadraticFour
+end AffineEvenCounts.QuadraticFour

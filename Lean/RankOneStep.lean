@@ -10,7 +10,7 @@ import Mathlib.Tactic.Linarith
 /-! The hyperplane-radical branch of the nonclassical induction. -/
 
 @[expose] public section
-namespace AffineSixteen.Nonclassical
+namespace AffineEvenCounts.Nonclassical
 open scoped Classical
 open HyperplaneRows RankOneRows ClassicalPhases
 local notation "𝔽" => ZMod 2
@@ -106,4 +106,4 @@ theorem rank_one_step : RankOneStep V := by
         (show HasDegreeLE (t+2-1) (fun x => Q x+Q x) from hqd)
       exact hhi.trans (ih Q hq0 hq hqd hl)
 
-end AffineSixteen.Nonclassical
+end AffineEvenCounts.Nonclassical

@@ -10,7 +10,7 @@ import Mathlib.Tactic.FieldSimp
 Appendix A, equation (23). -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.RankDomination
+namespace AffineEvenCounts.ValuationOne.RankDomination
 
 local notation "𝔽" => ZMod 2
 variable {V W : Type*} [AddCommGroup V] [AddCommGroup W] [Module 𝔽 V] [Module 𝔽 W]
@@ -366,4 +366,4 @@ theorem two_row_bound (φ : V →ₗ[𝔽] W) (hφ : Function.Surjective φ) {c 
     (by simpa only [ones_add] using perturbation_bound φ hφ hc (G+rowForm K c))
     (row_mass L hL c) (row_mass K hK c) (joint_row_mass L K hLK c)
 
-end AffineSixteen.ValuationOne.RankDomination
+end AffineEvenCounts.ValuationOne.RankDomination

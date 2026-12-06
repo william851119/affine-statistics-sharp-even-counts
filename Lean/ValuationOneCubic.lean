@@ -10,7 +10,7 @@ public import ClassicalCubic
 /-! The rank-one branch of the nonclassical cubic estimate, Lemma A.5. -/
 
 @[expose] public section
-namespace AffineSixteen.ValuationOne.Cubic
+namespace AffineEvenCounts.ValuationOne.Cubic
 open ClassicalPhases HyperplaneLift HyperplaneRows Residuals RankDomination SmallRank
 open scoped Classical
 local notation "𝔽" => ZMod 2
@@ -312,4 +312,4 @@ theorem cubic_low [Fintype V] {P : V → 𝕋} (hp : HasDegreeLE 3 P) (hz : P 0=
   have h₂ := positive_contraction_rank (m:=0) hp hn
   exact rank_one_cubic hp hz hn (by omega)
 
-end AffineSixteen.ValuationOne.Cubic
+end AffineEvenCounts.ValuationOne.Cubic
