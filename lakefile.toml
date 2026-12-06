@@ -1,0 +1,347 @@
+name = "AffineSixteen"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution", "Derivatives", "Complementarity", "MinimumSupport", "Stopping", "RankProducts"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "AffineModel"
+
+[[lean_lib]]
+name = "Polarization"
+
+[[lean_lib]]
+name = "EquationCells"
+
+[[lean_lib]]
+name = "FlatSampling"
+
+[[lean_lib]]
+name = "Attainment"
+
+[[lean_lib]]
+name = "AttainmentGeometry"
+
+[[lean_lib]]
+name = "EquationPhase"
+
+[[lean_lib]]
+name = "NormalCounts"
+
+[[lean_lib]]
+name = "ValuationOneEstimates"
+
+[[lean_lib]]
+name = "ValuationOne"
+
+[[lean_lib]]
+name = "ValuationOneQuadratic"
+
+[[lean_lib]]
+name = "ValuationOneConditional"
+
+[[lean_lib]]
+name = "ValuationOneResiduals"
+
+[[lean_lib]]
+name = "ValuationOneRankDomination"
+
+[[lean_lib]]
+name = "ValuationOneSmallRank"
+
+[[lean_lib]]
+name = "ValuationOneContractionRank"
+
+[[lean_lib]]
+name = "ValuationOneCubic"
+
+[[lean_lib]]
+name = "ValuationOneQuartic"
+
+[[lean_lib]]
+name = "ValuationOneQuarticFactor"
+
+[[lean_lib]]
+name = "ValuationOneQuarticRankOne"
+
+[[lean_lib]]
+name = "ClassicalQuarticFactor"
+
+[[lean_lib]]
+name = "BasicCubic"
+
+[[lean_lib]]
+name = "BasicCubicFactor"
+
+[[lean_lib]]
+name = "SymplecticPair"
+
+[[lean_lib]]
+name = "QuarticDividedSquare"
+
+[[lean_lib]]
+name = "CubicPairing"
+
+[[lean_lib]]
+name = "QuadraticFour"
+
+[[lean_lib]]
+name = "QuadraticFourTable"
+
+[[lean_lib]]
+name = "QuadraticFourCounts"
+
+[[lean_lib]]
+name = "QuadraticFourCertificate"
+
+[[lean_lib]]
+name = "CubicLinearCollapse"
+
+[[lean_lib]]
+name = "SingletonTables"
+
+[[lean_lib]]
+name = "CubicSeparated"
+
+[[lean_lib]]
+name = "NoNegativeRankTwo"
+
+[[lean_lib]]
+name = "NegativeRankTwo"
+
+[[lean_lib]]
+name = "SignedValuation"
+
+[[lean_lib]]
+name = "CubicAssembly"
+
+[[lean_lib]]
+name = "CubicLinearCore"
+
+[[lean_lib]]
+name = "CubicQuadraticCore"
+
+[[lean_lib]]
+name = "ValuationOneAssembly"
+
+[[lean_lib]]
+name = "CharacteristicTensor"
+
+[[lean_lib]]
+name = "CharacteristicResidual"
+
+[[lean_lib]]
+name = "TwoPoint"
+
+[[lean_lib]]
+name = "ClassicalTwoPoint"
+
+[[lean_lib]]
+name = "ClassicalExceptions"
+
+[[lean_lib]]
+name = "ClassicalInduction"
+
+[[lean_lib]]
+name = "NonclassicalReduction"
+
+[[lean_lib]]
+name = "NonclassicalInduction"
+
+[[lean_lib]]
+name = "HyperplaneLift"
+
+[[lean_lib]]
+name = "RankOneTop"
+
+[[lean_lib]]
+name = "PurePowerLift"
+
+[[lean_lib]]
+name = "HyperplaneRows"
+
+[[lean_lib]]
+name = "RowEstimates"
+
+[[lean_lib]]
+name = "WalshSpectrum"
+
+[[lean_lib]]
+name = "SmallSupports"
+
+[[lean_lib]]
+name = "SmallSupportCubes"
+
+[[lean_lib]]
+name = "SmallSupportGeometry"
+
+[[lean_lib]]
+name = "AlternatingForms"
+
+[[lean_lib]]
+name = "ContractionDensity"
+
+[[lean_lib]]
+name = "PluckerQuadratics"
+
+[[lean_lib]]
+name = "NoFactorCount"
+
+[[lean_lib]]
+name = "QuarticIncidence"
+
+[[lean_lib]]
+name = "QuarticAnchor"
+
+[[lean_lib]]
+name = "QuarticAnchorBias"
+
+[[lean_lib]]
+name = "QuarticSimpleBranch"
+
+[[lean_lib]]
+name = "ComplementaryRows"
+
+[[lean_lib]]
+name = "AlternatingBias"
+
+[[lean_lib]]
+name = "SimpleFamilies"
+
+[[lean_lib]]
+name = "BinaryExterior"
+
+[[lean_lib]]
+name = "QuarticTensor"
+
+[[lean_lib]]
+name = "DividedSquare"
+
+[[lean_lib]]
+name = "PfaffianSplit"
+
+[[lean_lib]]
+name = "QuarticSelectors"
+
+[[lean_lib]]
+name = "QuarticResidual"
+
+[[lean_lib]]
+name = "QuarticCount"
+
+[[lean_lib]]
+name = "QuarticAssembly"
+
+[[lean_lib]]
+name = "CubicLinearWhole"
+
+[[lean_lib]]
+name = "ExteriorDimension"
+
+[[lean_lib]]
+name = "HigherValuation"
+
+[[lean_lib]]
+name = "ClassicalIndicator"
+
+[[lean_lib]]
+name = "ClassicalTransition"
+
+[[lean_lib]]
+name = "ClassicalBase"
+
+[[lean_lib]]
+name = "ClassicalCircle"
+
+[[lean_lib]]
+name = "RankOneRows"
+
+[[lean_lib]]
+name = "RankOneStep"
+
+[[lean_lib]]
+name = "ClassicalCubic"
+
+[[lean_lib]]
+name = "CubicEight"
+
+[[lean_lib]]
+name = "CommonCubic"
+
+[[lean_lib]]
+name = "CubicRows"
+
+[[lean_lib]]
+name = "CubicDegenerate"
+
+[[lean_lib]]
+name = "CubicNormalRows"
+
+[[lean_lib]]
+name = "CubicRobust"
+
+[[lean_lib]]
+name = "CubicDescent"
+
+[[lean_lib]]
+name = "CubicSimple"
+
+[[lean_lib]]
+name = "MixedQuadraticRows"
+
+[[lean_lib]]
+name = "CommonCubicNonsimple"
+
+[[lean_lib]]
+name = "CubicAnchor"
+
+[[lean_lib]]
+name = "CubicQuadraticAnchor"
+
+[[lean_lib]]
+name = "QuadraticCorrelation"
+
+[[lean_lib]]
+name = "CubicFourRowCore"
+
+[[lean_lib]]
+name = "CubicSingleton"
+
+[[lean_lib]]
+name = "CubicSimpleSlices"
+
+[[lean_lib]]
+name = "CubicSlopeMatching"
+
+[[lean_lib]]
+name = "CubicSimpleCore"
+
+[[lean_lib]]
+name = "TopForm"
+
+[[lean_lib]]
+name = "PolynomialLift"
+
+[[lean_lib]]
+name = "Derivatives"
+
+[[lean_lib]]
+name = "Complementarity"
+
+[[lean_lib]]
+name = "MinimumSupport"
+
+[[lean_lib]]
+name = "Stopping"
+
+[[lean_lib]]
+name = "RankProducts"

@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AffineSixteen.affine_intersection_upper_bound",
+    "AffineSixteen.even_count_exact",
+    "AffineSixteen.signed_valuation_upper_bound"
+  ],
+  "definition_names": [
+    "AffineSixteen.Point",
+    "AffineSixteen.IsAffineFlat",
+    "AffineSixteen.affineFlats",
+    "AffineSixteen.intersectionProbability",
+    "AffineSixteen.beta",
+    "AffineSixteen.SignedValuation.hasValuation",
+    "AffineSixteen.SignedValuation.probability"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
