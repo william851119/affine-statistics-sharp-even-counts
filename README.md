@@ -21,7 +21,7 @@ I’m interested in a more intuitive explanation of why unions of parallel flats
 
 ## Source and scope
 
-Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](companion.pdf)
+Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](sharp-affine-subspace-statistics-at-every-even-count.pdf)
 
 The Lean declaration `AffineEvenCounts.sharp_affine_statistics` proves both parts of Theorem 1.1 together for every $n\ge d\ge k\ge1$. The paper goes further in Theorem 1.2 by classifying all maximizing sets when $n\ge d+2$. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
 

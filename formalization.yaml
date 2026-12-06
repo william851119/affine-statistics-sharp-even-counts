@@ -21,7 +21,7 @@ sources:
   - title: Sharp affine-subspace statistics at every even count
     authors: ["Ting-Wei Chao"]
     type: manuscript
-    location: "companion.pdf, Theorem 1.1, equations (1) and (2)"
+    location: "sharp-affine-subspace-statistics-at-every-even-count.pdf, Theorem 1.1, equations (1) and (2)"
     relationship: formalizes
   - title: On hypercube statistics
     authors: ["Noga Alon", "Maria Axenovich", "John Goldwasser"]
