@@ -88,15 +88,6 @@ theorem divisible_by_four_exact (n d k j : ℕ) (hdn : d ≤ n) (hkd : k ≤ d)
   intro A _
   exact higher_valuation_phase hk _ (phase_zero _ _) (phase_degree _ _)
 
-/-- Ting-Wei Chao's Theorem 1.1 in *Affine intersections divisible by sixteen*. -/
-theorem affine_intersection_upper_bound
-    (n d k j : ℕ) (hdn : d ≤ n) (_hd : 4 ≤ d) (hk : 4 ≤ k) (hj : Odd j)
-    (_hsize : j * 2 ^ k ≤ 2 ^ d) (A : Finset (Point n)) :
-    intersectionProbability d (j * 2 ^ k) A ≤ beta (n - d + k) (n - d) / beta n (n - d) := by
-  apply affine_upper_of_halfProbability hdn hj A
-  intro _
-  exact higher_valuation_phase (by omega) _ (phase_zero _ _) (phase_degree _ _)
-
 /-- For ambient dimension two above the flat dimension, the unconditional
 cubic estimate completes the valuation-one case. -/
 theorem even_count_exact_codimension_two (d k j : ℕ) (hkd : k ≤ d) (hk : 1 ≤ k) (hj : Odd j)
@@ -130,7 +121,7 @@ theorem even_count_exact_of_nonsimple_bias (n d k j : ℕ) (hdn : d ≤ n) (hkd 
       ⟨phase_degree _ _,phase_zero _ _,(phase_is_complementary _ _).2⟩
   · exact divisible_by_four_exact _ _ _ _ hdn hkd (by omega) hj hsize
 
-/-- Ting-Wei Chao's Theorem 1.1(2). At every positive even count the
+/-- Theorem 1.1(2). At every positive even count the
 finite upper bound is attained by a union of parallel affine flats. -/
 theorem even_count_exact
     (n d k j : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) (hj : Odd j)
@@ -146,5 +137,33 @@ theorem signed_valuation_upper_bound (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ 
     SignedValuation.probability d k f ≤ beta d (d-k) / beta n (d-k) :=
   SignedValuation.upper_of_nonsimple_bias n d k hdn hkd hk f
     (ClassicalQuartic.nonsimple_bias_of_nonbasic ClassicalCubic.nonbasic (Equation n))
+
+/-- The signed-weight bound and the attained maxima in Theorem 1.1. -/
+theorem sharp_affine_statistics (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) :
+    (∀ f : Point n → ℤ,
+      SignedValuation.probability d k f ≤ beta d (d - k) / beta n (d - k)) ∧
+    (∀ j : ℕ, Odd j → j ≤ 2 ^ (d - k) →
+      IsGreatest (Set.range (fun A : Finset (Point n) => intersectionProbability d (j * 2 ^ k) A))
+        (beta d (d - k) / beta n (d - k))) :=
+  ⟨signed_valuation_upper_bound n d k hdn hkd hk,
+    fun j => even_count_exact n d k j hdn hkd hk⟩
+
+/-- The divisible-by-sixteen upper bound follows by specializing the attained maximum. -/
+theorem affine_intersection_upper_bound
+    (n d k j : ℕ) (hdn : d ≤ n) (_hd : 4 ≤ d) (hk : 4 ≤ k) (hj : Odd j)
+    (_hsize : j * 2 ^ k ≤ 2 ^ d) (A : Finset (Point n)) :
+    intersectionProbability d (j * 2 ^ k) A ≤ beta (n - d + k) (n - d) / beta n (n - d) := by
+  have hjpos : 1 ≤ j := by obtain ⟨i, hi⟩ := hj; omega
+  have hpow : 2 ^ k ≤ (2 : ℕ) ^ d := by
+    calc 2 ^ k = 1 * 2 ^ k := (one_mul _).symm
+         _ ≤ j * 2 ^ k := Nat.mul_le_mul_right _ hjpos
+         _ ≤ 2 ^ d := _hsize
+  have hkd := (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).mp hpow
+  have hsize : j ≤ 2 ^ (d - k) := by
+    apply Nat.le_of_mul_le_mul_right (c := 2 ^ k) _ (by positivity)
+    rwa [← pow_add, Nat.sub_add_cancel hkd]
+  have hmax := (sharp_affine_statistics n d k hdn hkd (by omega)).2 j hj hsize
+  rw [beta_ratio_swap hkd hdn]
+  exact hmax.2 ⟨A, rfl⟩
 
 end AffineSixteen

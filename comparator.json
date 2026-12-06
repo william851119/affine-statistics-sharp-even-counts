@@ -2,9 +2,7 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "AffineSixteen.affine_intersection_upper_bound",
-    "AffineSixteen.even_count_exact",
-    "AffineSixteen.signed_valuation_upper_bound"
+    "AffineSixteen.sharp_affine_statistics"
   ],
   "definition_names": [
     "AffineSixteen.Point",

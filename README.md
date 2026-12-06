@@ -1,6 +1,6 @@
 # Sharp affine-subspace statistics at every even count
 
-ChatGPT 6 Pro developed the mathematical arguments in the source manuscripts. Ting-Wei Chao is the credited manuscript author, directed the Lean formalization, and is its responsible maintainer. Codex wrote the Lean statements and proofs.
+Ting-Wei Chao is responsible for this work. ChatGPT 6 Pro developed the mathematical arguments. Codex wrote the Lean statements and proofs.
 
 ## Result
 
@@ -17,15 +17,9 @@ The same fraction bounds the probability that the sum of **any integer weight** 
 
 ## Source and scope
 
-The three statements in [Challenge.lean](Challenge.lean) come from two manuscripts by Ting-Wei Chao.
+Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](companion.pdf)
 
-| Source | Statement | Proved declaration in `AffineSixteen` |
-|---|---|---|
-| Ting-Wei Chao, *Sharp affine-subspace statistics at every even count*, Theorem 1.1(1), p. 1 | Signed-weight valuation bound | `signed_valuation_upper_bound` |
-| Same manuscript, Theorem 1.1(2), p. 2 | Exact finite maximum and attainment at every positive even count | `even_count_exact` |
-| Ting-Wei Chao, *Affine intersections divisible by sixteen*, Theorem 1.1 | Finite upper bound for a count divisible by sixteen, in the note's codimension-product form | `affine_intersection_upper_bound` |
-
-Theorem 1.2 of *Sharp affine-subspace statistics at every even count* classifies all extremizers when $n\ge d+2$. That classification is outside the three recorded statements. The limiting formula above follows from the finite maximum.
+The Lean declaration `AffineSixteen.sharp_affine_statistics` proves both parts of Theorem 1.1 together for every $n\ge d\ge k\ge1$. Counts divisible by sixteen are precisely the cases $k\ge4$ in the same theorem. The paper goes further in Theorem 1.2 by classifying all maximizing sets when $n\ge d+2$. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
 
 ## Earlier results
 
@@ -35,7 +29,7 @@ Ting-Wei Chao, Zixuan Xu and Dmitrii Zakharov counted the flats transverse to th
 
 ## Formalization
 
-[Solution.lean](Solution.lean) contains the three public proofs. The finite normalization comes from sampling independent affine equations, and the lower bound comes from transverse intersections with parallel flats. For the upper bound, signed sums on affine flats give cube differences of a circle-valued polynomial. The proof uses a derivative induction for valuations at least two. At valuation one it uses the additional symmetry of that polynomial, estimates for binary cubics and quartics, and kernel-checked finite calculations on at most four binary coordinates for the relevant small-coordinate cases. Some intermediate cubic estimates use alternative arguments developed during formalization.
+All Lean sources are in the [Lean folder](Lean/). The finite normalization comes from sampling independent affine equations, and the lower bound comes from transverse intersections with parallel flats. For the upper bound, signed sums on affine flats give cube differences of a circle-valued polynomial. The proof uses a derivative induction for valuations at least two. At valuation one it uses the additional symmetry of that polynomial, estimates for binary cubics and quartics, and kernel-checked finite calculations on three and four binary coordinates. Some intermediate cubic estimates use alternative arguments developed during formalization.
 
 The project pins Lean 4.36.0 and the Mathlib revision in [lake-manifest.json](lake-manifest.json). With Lean's toolchain manager installed, build from the repository root.
 
@@ -44,7 +38,7 @@ lake exe cache get
 lake build Challenge Solution
 ```
 
-[comparator.json](comparator.json) names the three theorems and seven definitions. Each theorem in the independent Challenge has an intentional proof placeholder. The Solution proofs use ordinary Lean foundations, permitting `propext`, `Classical.choice` and `Quot.sound`. The manual **Palomar preflight** workflow runs the pinned registry pipeline on a pushed commit. [Palomar submission guide](https://palomar-registry.org/how-to-submit)
+Palomar calls the file containing the statement to be audited the **Challenge**, and the file supplying its proof the **Solution**. Comparator checks that the proof establishes the stated theorem using its seven definitions. The Solution uses the standard axioms `propext`, `Classical.choice` and `Quot.sound`. The manual **Palomar preflight** workflow runs the pinned registry pipeline on a pushed commit. [Comparator configuration](comparator.json) · [Palomar submission guide](https://palomar-registry.org/how-to-submit)
 
 ## License
 

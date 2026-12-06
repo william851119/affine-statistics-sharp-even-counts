@@ -8,8 +8,8 @@ project:
     Writing s as j times 2^k with j odd, a union of j parallel flats of
     codimension d-k attains the maximum. The same finite rank-product ratio
     bounds the probability that an arbitrary integer weight on the flat sums
-    to an odd multiple of 2^k. The project also proves the companion note's
-    upper bound for counts divisible by sixteen.
+    to an odd multiple of 2^k. Values of k at least four give the case of
+    counts divisible by sixteen.
   authors: ["Ting-Wei Chao"]
   responsible_maintainers: ["Ting-Wei Chao"]
   license: CC-BY-NC-SA-4.0
@@ -20,14 +20,8 @@ classification:
   msc2020: ["05D05", "05B25"]
 sources:
   - title: Sharp affine-subspace statistics at every even count
-    authors: ["Ting-Wei Chao"]
     type: manuscript
-    location: "Theorem 1.1, equations (1) and (2), pp. 1–2"
-    relationship: formalizes
-  - title: Affine intersections divisible by sixteen
-    authors: ["Ting-Wei Chao"]
-    type: manuscript
-    location: "Theorem 1.1"
+    location: "companion.pdf, Theorem 1.1, equations (1) and (2)"
     relationship: formalizes
   - title: Affine Subspace Statistics in the Hypercube
     authors: ["Zixuan Xu"]
@@ -47,36 +41,26 @@ automation:
       framework: ChatGPT
       models: ["GPT 6 Pro"]
       tool_setup: >-
-        ChatGPT 6 Pro developed the mathematical arguments in the source
-        manuscripts, as reported by Ting-Wei Chao, their credited author.
+        ChatGPT 6 Pro developed the mathematical arguments in the companion paper.
     - method: agent
       framework: OpenAI Codex
       tool_setup: >-
         Codex agents wrote Lean declarations and proofs, checked the mathematical
-        reductions against the manuscripts, and ran Lean 4.36.0 with the pinned
-        Mathlib dependency. Ting-Wei Chao directed the Lean formalization
-        and is its responsible maintainer.
+        reductions against the manuscript, and ran Lean 4.36.0 with the pinned
+        Mathlib dependency. Ting-Wei Chao is responsible for this work.
 review:
   status: unchecked
   notes: >-
-    Lean 4.36.0 built all three public theorems and its standalone kernel
-    checker replayed their exported proofs. The only reported axioms were
+    Lean 4.36.0 built the combined theorem and its standalone kernel
+    checker replayed its exported proof. The only reported axioms were
     propext, Classical.choice and Quot.sound. Codex checked the definitions
-    and statements against the source manuscripts. Independent human
+    and statement against the companion paper. Independent human
     mathematical review has not been reported. Palomar performs its own
     mechanical verification and editorial review on the submitted commit.
 alignment:
   namespace: AffineSixteen
   statements:
-    - source: "Every-even-count manuscript, Theorem 1.1, equation (2)"
-      lean: AffineSixteen.even_count_exact
-      module: Solution
-      status: proved
-    - source: "Every-even-count manuscript, Theorem 1.1, equation (1)"
-      lean: AffineSixteen.signed_valuation_upper_bound
-      module: Solution
-      status: proved
-    - source: "Divisible-by-sixteen manuscript, Theorem 1.1"
-      lean: AffineSixteen.affine_intersection_upper_bound
+    - source: "Companion paper, Theorem 1.1, equations (1) and (2)"
+      lean: AffineSixteen.sharp_affine_statistics
       module: Solution
       status: proved

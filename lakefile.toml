@@ -1,5 +1,6 @@
 name = "AffineSixteen"
 version = "0.1.0"
+srcDir = "Lean"
 defaultTargets = ["Challenge", "Solution", "Derivatives", "Complementarity", "MinimumSupport", "Stopping", "RankProducts"]
 
 [[require]]

@@ -10,11 +10,10 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 /-!
 # Sharp affine-subspace statistics at every even count
 
-Ting-Wei Chao's *Sharp affine-subspace statistics at every even count*, Theorem 1.1,
-gives a signed-weight upper bound and the exact maximum for individual even counts.
-The companion *Affine intersections divisible by sixteen* gives an upper bound
-when the prescribed count is divisible by sixteen. All three statements concern
-uniform affine `d`-flats of the binary `n`-space, counted once by their point sets.
+Theorem 1.1 of *Sharp affine-subspace statistics at every even count* gives a
+signed-weight upper bound and the exact maximum for each positive even count.
+The probabilities use uniform affine `d`-flats of binary `n`-space, counted
+once by their point sets.
 -/
 
 @[expose] public section
@@ -60,32 +59,15 @@ noncomputable def probability {n : ℕ} (d k : ℕ) (f : Point n → ℤ) : ℚ 
 
 end SignedValuation
 
-/-- Theorem 1.1. For `n ≥ d ≥ 4`, let `s = j * 2^k ≤ 2^d` with `j` odd and `k ≥ 4`.
-For every set of points `A`, the probability of exactly `s` intersections is at most
-`beta (c + k) c / beta n c`, where `c = n - d`. -/
-theorem affine_intersection_upper_bound
-    (n d k j : ℕ) (hdn : d ≤ n) (hd : 4 ≤ d) (hk : 4 ≤ k) (hj : Odd j)
-    (hsize : j * 2 ^ k ≤ 2 ^ d) (A : Finset (Point n)) :
-    intersectionProbability d (j * 2 ^ k) A ≤ beta (n - d + k) (n - d) / beta n (n - d) := by
-  sorry
-
-/-- Theorem 1.1, equation (2), of the every-even-count manuscript. Given
-`n ≥ d ≥ k ≥ 1` and a positive odd `j ≤ 2^(d-k)`, the displayed fraction is the
-greatest achievable probability of exactly `j * 2^k` intersections. In particular,
-some point set `A` attains this value. The numerator is the manuscript's
-`C(d,k)` and the denominator is its finite-ambient correction `η(n,d-k)`. -/
-theorem even_count_exact
-    (n d k j : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) (hj : Odd j)
-    (hsize : j ≤ 2 ^ (d - k)) :
-    IsGreatest (Set.range (fun A : Finset (Point n) => intersectionProbability d (j * 2 ^ k) A))
-      (beta d (d - k) / beta n (d - k)) := by
-  sorry
-
-/-- Theorem 1.1, equation (1). The same upper bound controls the entire
-valuation event simultaneously for every integer weight. -/
-theorem signed_valuation_upper_bound (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k)
-    (f : Point n → ℤ) :
-    SignedValuation.probability d k f ≤ beta d (d-k) / beta n (d-k) := by
+/-- For fixed dimensions and positive valuation, the finite rank-product ratio
+bounds the valuation event for every integer weight. For each admissible odd
+`j`, a point set attains this same bound at the single count `j * 2^k`. -/
+theorem sharp_affine_statistics (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) :
+    (∀ f : Point n → ℤ,
+      SignedValuation.probability d k f ≤ beta d (d - k) / beta n (d - k)) ∧
+    (∀ j : ℕ, Odd j → j ≤ 2 ^ (d - k) →
+      IsGreatest (Set.range (fun A : Finset (Point n) => intersectionProbability d (j * 2 ^ k) A))
+        (beta d (d - k) / beta n (d - k))) := by
   sorry
 
 end AffineSixteen
