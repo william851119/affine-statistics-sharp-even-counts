@@ -15,6 +15,10 @@ A union of $j$ distinct parallel flats of codimension $d-k$ attains the maximum.
 
 The same fraction bounds the probability that the sum of **any integer weight** on $F$ has exact two-adic valuation $k$. One event here includes all odd integer multiples of $2^k$, positive and negative. A zero sum has infinite valuation.
 
+## Understanding the proof
+
+I’m interested in a more intuitive explanation of why unions of parallel flats attain the maximum. If you’d like to explore this question together or share an idea for a simpler proof, please email me at [twchao@mit.edu](mailto:twchao@mit.edu).
+
 ## Source and scope
 
 Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](companion.pdf)
