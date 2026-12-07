@@ -138,15 +138,27 @@ theorem signed_valuation_upper_bound (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ 
   SignedValuation.upper_of_nonsimple_bias n d k hdn hkd hk f
     (ClassicalQuartic.nonsimple_bias_of_nonbasic ClassicalCubic.nonbasic (Equation n))
 
-/-- The signed-weight bound and the attained maxima in Theorem 1.1. -/
+/-- The signed-weight bound and the maxima attained by unions of parallel flats in Theorem 1.1. -/
 theorem sharp_affine_statistics (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) :
     (∀ f : Point n → ℤ,
       SignedValuation.probability d k f ≤ beta d (d - k) / beta n (d - k)) ∧
     (∀ j : ℕ, Odd j → j ≤ 2 ^ (d - k) →
       IsGreatest (Set.range (fun A : Finset (Point n) => intersectionProbability d (j * 2 ^ k) A))
-        (beta d (d - k) / beta n (d - k))) :=
-  ⟨signed_valuation_upper_bound n d k hdn hkd hk,
-    fun j => even_count_exact n d k j hdn hkd hk⟩
+        (beta d (d - k) / beta n (d - k)) ∧
+      ∃ (π : Point n →ₗ[ZMod 2] Point (d - k)) (T : Finset (Point (d - k)))
+        (A : Finset (Point n)), Function.Surjective π ∧ T.card = j ∧
+        (∀ x, x ∈ A ↔ π x ∈ T) ∧
+        intersectionProbability d (j * 2 ^ k) A = beta d (d - k) / beta n (d - k)) := by
+  refine ⟨signed_valuation_upper_bound n d k hdn hkd hk, ?_⟩
+  intro j hj hsize
+  have hmax := even_count_exact n d k j hdn hkd hk hj hsize
+  obtain ⟨b, T, hb, hT, hlower⟩ := Attainment.exists_parallel_lower hdn (Nat.sub_le d k) hsize
+  let A := Attainment.parallelUnion b T
+  refine ⟨hmax, LinearMap.pi b, T, A, Attainment.rows_surjective b hb, hT, ?_, ?_⟩
+  · intro x
+    simp [A, Attainment.parallelUnion]
+  · apply le_antisymm (hmax.2 ⟨A, rfl⟩)
+    simpa only [show d - (d - k) = k by omega] using hlower
 
 /-- The divisible-by-sixteen upper bound follows by specializing the attained maximum. -/
 theorem affine_intersection_upper_bound
@@ -162,7 +174,7 @@ theorem affine_intersection_upper_bound
   have hsize : j ≤ 2 ^ (d - k) := by
     apply Nat.le_of_mul_le_mul_right (c := 2 ^ k) _ (by positivity)
     rwa [← pow_add, Nat.sub_add_cancel hkd]
-  have hmax := (sharp_affine_statistics n d k hdn hkd (by omega)).2 j hj hsize
+  have hmax := ((sharp_affine_statistics n d k hdn hkd (by omega)).2 j hj hsize).1
   rw [beta_ratio_swap hkd hdn]
   exact hmax.2 ⟨A, rfl⟩
 

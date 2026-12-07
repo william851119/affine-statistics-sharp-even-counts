@@ -21,9 +21,9 @@ I’m interested in a more intuitive explanation of why unions of parallel flats
 
 ## Source and scope
 
-Theorem 1.1 of the companion paper gives both the signed-weight bound and the exact maximum for point sets. Its proof constructs a union of parallel flats attaining the maximum. [Read *Sharp affine-subspace statistics at every even count* (PDF)](sharp-affine-subspace-statistics-at-every-even-count.pdf)
+The compared Lean theorem includes the two finite formulas in Theorem 1.1 of the companion paper. Equation (1) bounds the signed-weight valuation event. Equation (2) gives the exact maximum for each positive even intersection count. [Read *Sharp affine-subspace statistics at every even count* (PDF)](sharp-affine-subspace-statistics-at-every-even-count.pdf)
 
-The Lean declaration `AffineEvenCounts.sharp_affine_statistics` proves both parts of Theorem 1.1 together for every $n\ge d\ge k\ge1$. The paper goes further in Theorem 1.2 by classifying all maximizing sets when $n\ge d+2$. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
+For each admissible $j$, `AffineEvenCounts.sharp_affine_statistics` also proves that there exist a surjective linear map $L\colon\mathbb F_2^n\to\mathbb F_2^{d-k}$ and a $j$-element set $T$ such that $A=L^{-1}(T)$ attains the maximum. Each fiber is a coset of $\ker L$, so this witness is a union of exactly $j$ distinct parallel flats of codimension $d-k$. The paper separately classifies all maximizing sets for $n\ge d+2$ in Theorem 1.2. [Lean statement](Lean/Challenge.lean#L65) · [Lean proof](Lean/Solution.lean#L142)
 
 ## Earlier results
 

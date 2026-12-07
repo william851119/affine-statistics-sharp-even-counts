@@ -59,15 +59,19 @@ noncomputable def probability {n : ℕ} (d k : ℕ) (f : Point n → ℤ) : ℚ 
 
 end SignedValuation
 
-/-- For fixed dimensions and positive valuation, the finite rank-product ratio
-bounds the valuation event for every integer weight. For each admissible odd
-`j`, a point set attains this same bound at the single count `j * 2^k`. -/
+/-- The finite rank-product ratio bounds the valuation event for every integer
+weight. At each admissible count `j * 2^k`, a union of `j` fibers of a
+surjective linear map onto binary `(d-k)`-space attains the maximum. -/
 theorem sharp_affine_statistics (n d k : ℕ) (hdn : d ≤ n) (hkd : k ≤ d) (hk : 1 ≤ k) :
     (∀ f : Point n → ℤ,
       SignedValuation.probability d k f ≤ beta d (d - k) / beta n (d - k)) ∧
     (∀ j : ℕ, Odd j → j ≤ 2 ^ (d - k) →
       IsGreatest (Set.range (fun A : Finset (Point n) => intersectionProbability d (j * 2 ^ k) A))
-        (beta d (d - k) / beta n (d - k))) := by
+        (beta d (d - k) / beta n (d - k)) ∧
+      ∃ (π : Point n →ₗ[ZMod 2] Point (d - k)) (T : Finset (Point (d - k)))
+        (A : Finset (Point n)), Function.Surjective π ∧ T.card = j ∧
+        (∀ x, x ∈ A ↔ π x ∈ T) ∧
+        intersectionProbability d (j * 2 ^ k) A = beta d (d - k) / beta n (d - k)) := by
   sorry
 
 end AffineEvenCounts

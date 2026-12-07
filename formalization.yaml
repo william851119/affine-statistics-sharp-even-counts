@@ -5,8 +5,10 @@ project:
     For a uniformly sampled affine d-flat in binary n-space, the formalization
     determines the maximum probability of meeting a point set in exactly s
     points for every positive even s at most 2^d and every n at least d.
-    Writing s as j times 2^k with j odd, a union of j parallel flats of
-    codimension d-k attains the maximum. The same finite rank-product ratio
+    Writing s as j times 2^k with j odd, the theorem gives an attaining set
+    as the inverse image of j points under a surjective linear map to binary
+    (d-k)-space. This is a union of j distinct parallel flats of codimension
+    d-k. The same finite rank-product ratio
     bounds the probability that an arbitrary integer weight on the flat sums
     to an odd multiple of 2^k.
   authors: ["Ting-Wei Chao"]
@@ -21,7 +23,7 @@ sources:
   - title: Sharp affine-subspace statistics at every even count
     authors: ["Ting-Wei Chao"]
     type: manuscript
-    location: "sharp-affine-subspace-statistics-at-every-even-count.pdf, Theorem 1.1, equations (1) and (2)"
+    location: "sharp-affine-subspace-statistics-at-every-even-count.pdf, Theorem 1.1, equations (1) and (2) and the attainment statement following (2)"
     relationship: formalizes
   - title: On hypercube statistics
     authors: ["Noga Alon", "Maria Axenovich", "John Goldwasser"]
@@ -66,7 +68,7 @@ review:
 alignment:
   namespace: AffineEvenCounts
   statements:
-    - source: "Companion paper, Theorem 1.1, equations (1) and (2)"
+    - source: "Theorem 1.1, equations (1) and (2), including existence of a maximizing union of j distinct parallel flats"
       lean: AffineEvenCounts.sharp_affine_statistics
       module: Solution
       status: proved
